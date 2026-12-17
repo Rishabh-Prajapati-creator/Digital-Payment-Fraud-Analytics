@@ -17,19 +17,19 @@ image paths below.
 
 ### Page 1 --- Executive Overview
 
-![Executive Overview](images/page1_executive_overview.png)
+![Executive Overview](Digital_Payment_Fraud_Analytics/power_bi/images/page1_executive_overview.png)
 
 ### Page 2 --- Fraud Deep Dive
 
-![Fraud Deep Dive](images/page2_fraud_deep_dive.png)
+![Fraud Deep Dive](Digital_Payment_Fraud_Analytics/power_bi/images/page2_fraud_deep_dive.png)
 
 ### Page 3 --- Customer & Merchant Risk
 
-![Customer & Merchant Risk](images/page3_customer_&_merchant_risk.png)
+![Customer & Merchant Risk](Digital_Payment_Fraud_Analytics/power_bi/images/page3_customer_&_merchant_risk.png)
 
 ### Page 4 --- Payment Operations
 
-![Payment Operations](images/page4_payment_operations.png)
+![Payment Operations](Digital_Payment_Fraud_Analytics/power_bi/images/page4_payment_operations.png)
 
 ## Project Objectives
 
