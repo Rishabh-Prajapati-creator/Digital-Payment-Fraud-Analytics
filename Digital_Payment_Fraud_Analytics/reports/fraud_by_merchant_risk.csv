@@ -1,0 +1,4 @@
+merchant_risk_tier,transactions,fraud_transactions,payment_value_inr,fraud_rate_pct
+High,907,62,212866.17,6.835722160970231
+Low,9466,128,2272643.25,1.3522079019649271
+Medium,4627,109,1123407.86,2.355738059217636

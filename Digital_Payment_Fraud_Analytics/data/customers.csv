@@ -1,0 +1,2501 @@
+customer_id,age,city,state,account_tenure_months,kyc_status,customer_segment
+C00001,22,Kolkata,Delhi,103,Verified,Regular
+C00002,59,Mumbai,Maharashtra,11,Verified,Regular
+C00003,52,Jaipur,West Bengal,90,Verified,New
+C00004,41,Delhi,West Bengal,62,Verified,Regular
+C00005,40,Mumbai,Rajasthan,91,Verified,Regular
+C00006,63,Delhi,Madhya Pradesh,55,Verified,Regular
+C00007,22,Chennai,Tamil Nadu,19,Verified,Premium
+C00008,54,Kolkata,Uttar Pradesh,91,Verified,Regular
+C00009,28,Chennai,Rajasthan,76,Verified,Regular
+C00010,22,Delhi,Karnataka,56,Verified,Regular
+C00011,45,Delhi,Uttar Pradesh,45,Verified,Regular
+C00012,69,Lucknow,Maharashtra,42,Verified,Regular
+C00013,56,Bhopal,Maharashtra,58,Verified,New
+C00014,58,Jaipur,Madhya Pradesh,32,Verified,Regular
+C00015,56,Delhi,West Bengal,34,Verified,Regular
+C00016,59,Lucknow,Madhya Pradesh,34,Verified,Regular
+C00017,45,Kolkata,Maharashtra,2,Verified,Premium
+C00018,24,Pune,Maharashtra,112,Verified,Regular
+C00019,62,Delhi,Rajasthan,29,Verified,Regular
+C00020,41,Bhopal,West Bengal,20,Verified,New
+C00021,44,Chennai,Uttar Pradesh,19,Pending,New
+C00022,37,Mumbai,Tamil Nadu,119,Verified,Regular
+C00023,27,Bengaluru,West Bengal,58,Verified,Regular
+C00024,67,Chennai,Tamil Nadu,40,Verified,New
+C00025,59,Mumbai,Uttar Pradesh,49,Verified,New
+C00026,52,Hyderabad,Delhi,11,Verified,Regular
+C00027,39,Chennai,Karnataka,38,Verified,Regular
+C00028,61,Bhopal,Maharashtra,30,Verified,Regular
+C00029,46,Mumbai,Rajasthan,97,Verified,Regular
+C00030,41,Pune,Karnataka,8,Verified,New
+C00031,41,Bhopal,Telangana,52,Verified,New
+C00032,30,Lucknow,Uttar Pradesh,95,Verified,New
+C00033,22,Bhopal,Telangana,101,Verified,Regular
+C00034,47,Delhi,Delhi,62,Verified,New
+C00035,65,Lucknow,Maharashtra,27,Verified,Regular
+C00036,21,Bhopal,Karnataka,41,Verified,Premium
+C00037,63,Hyderabad,Madhya Pradesh,27,Verified,Regular
+C00038,61,Chennai,Maharashtra,80,Verified,Regular
+C00039,32,Pune,Madhya Pradesh,36,Verified,New
+C00040,51,Chennai,Karnataka,76,Verified,Regular
+C00041,26,Bengaluru,Telangana,79,Verified,Premium
+C00042,58,Bhopal,Delhi,113,Verified,Regular
+C00043,55,Bhopal,Telangana,45,Verified,Regular
+C00044,36,Hyderabad,Maharashtra,116,Verified,Premium
+C00045,21,Lucknow,Uttar Pradesh,49,Verified,Regular
+C00046,69,Hyderabad,Telangana,82,Rejected,Regular
+C00047,41,Jaipur,Rajasthan,80,Verified,Regular
+C00048,65,Pune,West Bengal,99,Verified,New
+C00049,53,Chennai,Karnataka,57,Verified,New
+C00050,59,Delhi,Madhya Pradesh,96,Rejected,New
+C00051,58,Kolkata,Tamil Nadu,43,Verified,Premium
+C00052,28,Hyderabad,Delhi,59,Verified,Regular
+C00053,37,Bengaluru,Madhya Pradesh,60,Verified,Regular
+C00054,42,Delhi,Madhya Pradesh,85,Verified,Regular
+C00055,44,Bhopal,Maharashtra,75,Verified,Regular
+C00056,20,Delhi,Madhya Pradesh,10,Verified,Premium
+C00057,46,Jaipur,Madhya Pradesh,98,Verified,Regular
+C00058,26,Lucknow,Uttar Pradesh,91,Verified,Regular
+C00059,57,Mumbai,Karnataka,13,Verified,Premium
+C00060,54,Pune,West Bengal,116,Verified,Premium
+C00061,66,Pune,Maharashtra,80,Verified,Premium
+C00062,57,Hyderabad,West Bengal,11,Verified,Regular
+C00063,37,Kolkata,West Bengal,59,Verified,New
+C00064,69,Chennai,West Bengal,101,Verified,Regular
+C00065,39,Chennai,Maharashtra,34,Pending,Regular
+C00066,35,Chennai,West Bengal,112,Verified,Premium
+C00067,65,Lucknow,Maharashtra,51,Verified,New
+C00068,37,Kolkata,Maharashtra,28,Verified,Regular
+C00069,22,Hyderabad,Maharashtra,43,Verified,Premium
+C00070,42,Bhopal,Madhya Pradesh,63,Verified,Premium
+C00071,60,Lucknow,Madhya Pradesh,83,Verified,Regular
+C00072,28,Bhopal,Maharashtra,112,Verified,Premium
+C00073,42,Jaipur,Delhi,24,Verified,New
+C00074,24,Hyderabad,Rajasthan,116,Verified,Regular
+C00075,54,Jaipur,Delhi,64,Rejected,New
+C00076,43,Hyderabad,Telangana,16,Verified,Premium
+C00077,35,Bengaluru,Telangana,112,Verified,Premium
+C00078,30,Chennai,Maharashtra,42,Verified,New
+C00079,47,Bhopal,Uttar Pradesh,75,Verified,New
+C00080,53,Pune,Maharashtra,84,Verified,Regular
+C00081,67,Hyderabad,Telangana,2,Verified,Regular
+C00082,41,Chennai,Maharashtra,27,Verified,Regular
+C00083,26,Bengaluru,Maharashtra,83,Verified,New
+C00084,62,Kolkata,Tamil Nadu,39,Verified,Regular
+C00085,51,Hyderabad,Maharashtra,2,Pending,Regular
+C00086,55,Pune,Telangana,3,Verified,Regular
+C00087,23,Hyderabad,Uttar Pradesh,100,Verified,New
+C00088,34,Hyderabad,Karnataka,19,Verified,Premium
+C00089,58,Bhopal,Delhi,13,Pending,Regular
+C00090,62,Hyderabad,Maharashtra,68,Verified,Regular
+C00091,41,Mumbai,Uttar Pradesh,15,Verified,Regular
+C00092,60,Hyderabad,Telangana,79,Verified,Premium
+C00093,62,Pune,Maharashtra,66,Verified,Regular
+C00094,38,Mumbai,Madhya Pradesh,78,Verified,Regular
+C00095,65,Hyderabad,Tamil Nadu,59,Rejected,Regular
+C00096,33,Delhi,Delhi,94,Verified,Premium
+C00097,30,Pune,West Bengal,78,Verified,Regular
+C00098,54,Jaipur,Telangana,50,Verified,Regular
+C00099,51,Bhopal,Madhya Pradesh,2,Verified,Regular
+C00100,25,Hyderabad,Karnataka,33,Verified,Regular
+C00101,62,Lucknow,Maharashtra,16,Verified,Premium
+C00102,28,Bengaluru,Maharashtra,2,Verified,Premium
+C00103,60,Jaipur,Karnataka,33,Verified,Regular
+C00104,18,Pune,Tamil Nadu,25,Verified,Regular
+C00105,60,Jaipur,Delhi,10,Verified,Premium
+C00106,59,Jaipur,West Bengal,38,Verified,Premium
+C00107,59,Pune,Rajasthan,61,Verified,Regular
+C00108,53,Bengaluru,Madhya Pradesh,22,Verified,New
+C00109,42,Pune,Telangana,33,Verified,Regular
+C00110,55,Lucknow,Karnataka,3,Verified,Premium
+C00111,32,Bhopal,Maharashtra,7,Verified,Regular
+C00112,59,Bhopal,West Bengal,19,Verified,Regular
+C00113,47,Delhi,Madhya Pradesh,55,Verified,Regular
+C00114,42,Pune,Maharashtra,80,Pending,Regular
+C00115,44,Delhi,Karnataka,95,Verified,Regular
+C00116,48,Kolkata,Karnataka,76,Pending,Regular
+C00117,19,Bhopal,Karnataka,75,Verified,Regular
+C00118,25,Mumbai,Tamil Nadu,113,Verified,Regular
+C00119,31,Kolkata,Uttar Pradesh,31,Verified,Regular
+C00120,24,Bhopal,Maharashtra,96,Verified,Regular
+C00121,41,Lucknow,Uttar Pradesh,113,Verified,Regular
+C00122,53,Hyderabad,West Bengal,69,Verified,Regular
+C00123,52,Delhi,West Bengal,101,Verified,New
+C00124,42,Bhopal,West Bengal,17,Verified,New
+C00125,63,Bhopal,Delhi,106,Verified,Regular
+C00126,47,Pune,Rajasthan,68,Verified,New
+C00127,22,Bhopal,Karnataka,27,Verified,Premium
+C00128,58,Mumbai,Maharashtra,8,Verified,Premium
+C00129,48,Kolkata,West Bengal,87,Pending,New
+C00130,51,Mumbai,West Bengal,52,Pending,Regular
+C00131,47,Bhopal,Telangana,38,Verified,Regular
+C00132,47,Kolkata,Telangana,47,Verified,Regular
+C00133,22,Bhopal,Tamil Nadu,119,Verified,Premium
+C00134,47,Pune,Maharashtra,52,Verified,Regular
+C00135,60,Mumbai,Rajasthan,10,Verified,New
+C00136,34,Mumbai,Maharashtra,34,Verified,New
+C00137,49,Hyderabad,Tamil Nadu,18,Verified,Regular
+C00138,19,Jaipur,West Bengal,83,Verified,Premium
+C00139,36,Delhi,Maharashtra,97,Verified,Regular
+C00140,41,Lucknow,Madhya Pradesh,101,Verified,Regular
+C00141,70,Bengaluru,Telangana,76,Verified,New
+C00142,29,Chennai,Maharashtra,93,Verified,Premium
+C00143,32,Bengaluru,West Bengal,51,Verified,Regular
+C00144,39,Chennai,Maharashtra,76,Pending,Regular
+C00145,70,Chennai,West Bengal,13,Verified,Regular
+C00146,63,Mumbai,Rajasthan,65,Verified,Regular
+C00147,19,Pune,Tamil Nadu,67,Verified,New
+C00148,30,Jaipur,Uttar Pradesh,4,Verified,Regular
+C00149,61,Bhopal,Telangana,66,Verified,Regular
+C00150,21,Hyderabad,Maharashtra,87,Verified,Regular
+C00151,63,Lucknow,Delhi,45,Verified,Regular
+C00152,32,Lucknow,West Bengal,66,Verified,Regular
+C00153,66,Bhopal,Karnataka,35,Verified,Regular
+C00154,33,Hyderabad,West Bengal,33,Verified,New
+C00155,41,Lucknow,Uttar Pradesh,16,Verified,Regular
+C00156,53,Pune,Uttar Pradesh,40,Verified,Regular
+C00157,24,Mumbai,Madhya Pradesh,97,Verified,Regular
+C00158,47,Bengaluru,Delhi,113,Verified,Regular
+C00159,44,Kolkata,Delhi,77,Verified,New
+C00160,59,Delhi,Madhya Pradesh,75,Verified,Regular
+C00161,70,Chennai,Telangana,74,Rejected,Regular
+C00162,53,Jaipur,Maharashtra,58,Pending,Premium
+C00163,39,Delhi,Karnataka,51,Verified,Regular
+C00164,39,Chennai,Uttar Pradesh,75,Verified,Premium
+C00165,40,Bengaluru,Telangana,95,Verified,New
+C00166,61,Pune,Maharashtra,50,Verified,Regular
+C00167,35,Bengaluru,Rajasthan,68,Verified,Regular
+C00168,26,Bhopal,Delhi,57,Verified,Regular
+C00169,35,Mumbai,Telangana,35,Verified,Regular
+C00170,19,Bhopal,Maharashtra,35,Verified,Regular
+C00171,23,Jaipur,West Bengal,10,Verified,Premium
+C00172,22,Lucknow,Tamil Nadu,53,Verified,New
+C00173,58,Lucknow,Uttar Pradesh,86,Verified,Premium
+C00174,56,Delhi,Telangana,83,Verified,Regular
+C00175,54,Bhopal,Karnataka,119,Verified,Regular
+C00176,42,Pune,Delhi,5,Verified,Regular
+C00177,56,Bhopal,Karnataka,92,Verified,Regular
+C00178,26,Lucknow,Tamil Nadu,96,Verified,Premium
+C00179,65,Pune,Maharashtra,53,Verified,Premium
+C00180,44,Hyderabad,Tamil Nadu,34,Verified,Premium
+C00181,67,Delhi,Uttar Pradesh,43,Verified,Premium
+C00182,26,Delhi,Rajasthan,82,Verified,Regular
+C00183,44,Hyderabad,West Bengal,104,Verified,Regular
+C00184,54,Lucknow,Uttar Pradesh,78,Verified,Premium
+C00185,44,Pune,Rajasthan,62,Verified,New
+C00186,41,Chennai,West Bengal,79,Verified,Regular
+C00187,26,Bengaluru,Uttar Pradesh,9,Verified,Regular
+C00188,38,Pune,Delhi,73,Verified,Regular
+C00189,30,Kolkata,Uttar Pradesh,6,Verified,Regular
+C00190,33,Bhopal,Karnataka,116,Verified,Regular
+C00191,54,Jaipur,Rajasthan,107,Verified,New
+C00192,51,Kolkata,Madhya Pradesh,62,Verified,Regular
+C00193,50,Bhopal,Tamil Nadu,45,Verified,Regular
+C00194,37,Chennai,Maharashtra,88,Verified,Regular
+C00195,68,Bhopal,Telangana,77,Verified,Regular
+C00196,22,Hyderabad,Tamil Nadu,85,Pending,Regular
+C00197,36,Delhi,Madhya Pradesh,62,Verified,Regular
+C00198,24,Chennai,Madhya Pradesh,29,Verified,Regular
+C00199,35,Delhi,Maharashtra,9,Verified,New
+C00200,68,Delhi,Madhya Pradesh,34,Verified,Regular
+C00201,37,Lucknow,Tamil Nadu,64,Verified,New
+C00202,66,Jaipur,Tamil Nadu,51,Verified,Regular
+C00203,44,Bengaluru,Uttar Pradesh,61,Verified,Regular
+C00204,55,Lucknow,West Bengal,34,Verified,Regular
+C00205,42,Mumbai,Maharashtra,113,Verified,Regular
+C00206,32,Bengaluru,Tamil Nadu,45,Verified,Regular
+C00207,58,Jaipur,Rajasthan,102,Verified,New
+C00208,69,Hyderabad,Rajasthan,47,Pending,Regular
+C00209,31,Jaipur,Tamil Nadu,54,Verified,Regular
+C00210,59,Lucknow,Maharashtra,73,Verified,Regular
+C00211,31,Mumbai,Delhi,32,Verified,Regular
+C00212,55,Mumbai,Delhi,27,Verified,Regular
+C00213,59,Bhopal,Tamil Nadu,46,Pending,Regular
+C00214,41,Pune,West Bengal,97,Pending,Regular
+C00215,57,Pune,Uttar Pradesh,18,Verified,Regular
+C00216,32,Chennai,Karnataka,53,Verified,New
+C00217,22,Chennai,Rajasthan,81,Verified,Regular
+C00218,23,Kolkata,West Bengal,85,Verified,Regular
+C00219,41,Pune,Maharashtra,53,Verified,Regular
+C00220,65,Delhi,Telangana,10,Verified,Regular
+C00221,24,Kolkata,Telangana,2,Verified,New
+C00222,42,Kolkata,Uttar Pradesh,57,Verified,Premium
+C00223,55,Delhi,Madhya Pradesh,98,Verified,New
+C00224,28,Hyderabad,Uttar Pradesh,4,Verified,Regular
+C00225,56,Jaipur,Maharashtra,107,Verified,Premium
+C00226,34,Kolkata,Tamil Nadu,82,Verified,Regular
+C00227,60,Delhi,Telangana,1,Verified,New
+C00228,48,Mumbai,Rajasthan,42,Verified,Regular
+C00229,46,Pune,Maharashtra,27,Verified,Regular
+C00230,27,Chennai,Karnataka,114,Verified,New
+C00231,42,Bhopal,Delhi,67,Verified,Regular
+C00232,63,Pune,Tamil Nadu,39,Pending,Regular
+C00233,19,Bhopal,Karnataka,34,Verified,Regular
+C00234,58,Bengaluru,Delhi,68,Verified,Regular
+C00235,44,Chennai,Telangana,1,Verified,Regular
+C00236,56,Delhi,Uttar Pradesh,31,Verified,Regular
+C00237,53,Pune,Maharashtra,20,Verified,Regular
+C00238,40,Delhi,Uttar Pradesh,75,Verified,Regular
+C00239,34,Chennai,Madhya Pradesh,81,Verified,New
+C00240,51,Hyderabad,Madhya Pradesh,57,Verified,Regular
+C00241,25,Delhi,Telangana,17,Verified,Regular
+C00242,48,Mumbai,Uttar Pradesh,45,Verified,Regular
+C00243,23,Pune,Madhya Pradesh,102,Verified,Regular
+C00244,52,Bhopal,Madhya Pradesh,25,Verified,Premium
+C00245,51,Delhi,Telangana,20,Verified,Regular
+C00246,22,Chennai,Karnataka,14,Verified,Regular
+C00247,58,Bengaluru,Maharashtra,99,Verified,Regular
+C00248,40,Lucknow,Madhya Pradesh,15,Verified,Regular
+C00249,59,Chennai,Madhya Pradesh,70,Verified,Regular
+C00250,20,Bhopal,Maharashtra,120,Verified,Regular
+C00251,27,Bengaluru,Delhi,78,Verified,Premium
+C00252,44,Mumbai,Tamil Nadu,50,Verified,Regular
+C00253,27,Pune,Rajasthan,25,Verified,Premium
+C00254,35,Kolkata,Maharashtra,1,Verified,Regular
+C00255,53,Bhopal,Telangana,19,Verified,Regular
+C00256,25,Lucknow,Telangana,115,Verified,Premium
+C00257,53,Lucknow,Maharashtra,18,Verified,New
+C00258,23,Kolkata,Karnataka,3,Verified,New
+C00259,27,Hyderabad,West Bengal,98,Verified,Regular
+C00260,49,Chennai,Karnataka,51,Verified,Regular
+C00261,60,Delhi,Madhya Pradesh,43,Verified,Regular
+C00262,27,Chennai,Maharashtra,87,Verified,Premium
+C00263,33,Hyderabad,Maharashtra,63,Verified,Regular
+C00264,67,Mumbai,Tamil Nadu,110,Verified,Regular
+C00265,70,Bengaluru,Uttar Pradesh,57,Verified,Regular
+C00266,48,Pune,Uttar Pradesh,86,Verified,New
+C00267,41,Hyderabad,Maharashtra,106,Verified,Regular
+C00268,36,Bhopal,West Bengal,56,Verified,Regular
+C00269,50,Chennai,West Bengal,35,Pending,Premium
+C00270,49,Bhopal,Maharashtra,117,Verified,Regular
+C00271,33,Kolkata,Delhi,28,Pending,New
+C00272,19,Mumbai,Tamil Nadu,5,Verified,New
+C00273,26,Bengaluru,Karnataka,70,Verified,New
+C00274,68,Jaipur,Tamil Nadu,119,Verified,Premium
+C00275,40,Pune,West Bengal,11,Verified,Regular
+C00276,43,Hyderabad,Karnataka,102,Verified,Regular
+C00277,42,Pune,Karnataka,100,Verified,Regular
+C00278,59,Bhopal,Uttar Pradesh,112,Verified,Premium
+C00279,21,Hyderabad,Telangana,51,Verified,Regular
+C00280,22,Mumbai,Delhi,31,Verified,Regular
+C00281,32,Hyderabad,Rajasthan,62,Pending,Regular
+C00282,43,Bhopal,Rajasthan,18,Verified,Regular
+C00283,53,Jaipur,Uttar Pradesh,102,Rejected,Regular
+C00284,44,Lucknow,Rajasthan,80,Verified,Regular
+C00285,41,Bhopal,Madhya Pradesh,58,Verified,Regular
+C00286,67,Delhi,Maharashtra,62,Verified,Premium
+C00287,26,Bengaluru,Karnataka,86,Verified,Regular
+C00288,48,Mumbai,Uttar Pradesh,63,Verified,Regular
+C00289,46,Mumbai,Karnataka,101,Verified,Regular
+C00290,43,Lucknow,Karnataka,111,Verified,Regular
+C00291,60,Bhopal,Uttar Pradesh,114,Verified,Regular
+C00292,32,Delhi,Uttar Pradesh,75,Verified,Regular
+C00293,68,Jaipur,Telangana,90,Verified,New
+C00294,35,Pune,Rajasthan,38,Verified,Regular
+C00295,46,Mumbai,Madhya Pradesh,5,Verified,Regular
+C00296,45,Bhopal,Rajasthan,49,Verified,Regular
+C00297,63,Lucknow,Maharashtra,105,Rejected,Regular
+C00298,41,Pune,West Bengal,17,Verified,Premium
+C00299,33,Jaipur,Delhi,66,Verified,Regular
+C00300,19,Hyderabad,Uttar Pradesh,24,Verified,Regular
+C00301,37,Jaipur,Maharashtra,52,Verified,New
+C00302,61,Chennai,Madhya Pradesh,18,Verified,Regular
+C00303,18,Bhopal,Delhi,89,Verified,Regular
+C00304,65,Mumbai,Tamil Nadu,98,Verified,Regular
+C00305,46,Delhi,Karnataka,92,Verified,Regular
+C00306,25,Bhopal,Uttar Pradesh,85,Verified,Regular
+C00307,34,Bengaluru,Telangana,29,Rejected,Regular
+C00308,47,Hyderabad,Rajasthan,64,Verified,Regular
+C00309,34,Jaipur,Maharashtra,13,Verified,Premium
+C00310,23,Delhi,Tamil Nadu,45,Verified,New
+C00311,53,Pune,Madhya Pradesh,61,Verified,New
+C00312,53,Bengaluru,Madhya Pradesh,81,Verified,Regular
+C00313,24,Delhi,Karnataka,12,Verified,Regular
+C00314,32,Bhopal,Telangana,98,Verified,Regular
+C00315,30,Delhi,Tamil Nadu,56,Verified,Regular
+C00316,52,Mumbai,Maharashtra,106,Verified,Regular
+C00317,56,Kolkata,Maharashtra,64,Verified,Regular
+C00318,56,Lucknow,Delhi,66,Pending,Regular
+C00319,67,Delhi,Rajasthan,84,Verified,Premium
+C00320,58,Jaipur,Karnataka,99,Verified,Regular
+C00321,34,Pune,Telangana,19,Verified,Regular
+C00322,23,Lucknow,Uttar Pradesh,62,Verified,Regular
+C00323,50,Delhi,West Bengal,4,Verified,Regular
+C00324,66,Bhopal,Telangana,57,Verified,Regular
+C00325,69,Kolkata,Madhya Pradesh,98,Verified,Premium
+C00326,30,Lucknow,Telangana,104,Verified,Regular
+C00327,30,Hyderabad,Maharashtra,35,Verified,Regular
+C00328,19,Bhopal,Karnataka,47,Pending,New
+C00329,25,Kolkata,Delhi,67,Verified,Regular
+C00330,47,Delhi,Tamil Nadu,48,Verified,New
+C00331,46,Bhopal,Maharashtra,22,Verified,Premium
+C00332,37,Jaipur,Uttar Pradesh,37,Verified,Regular
+C00333,34,Hyderabad,Telangana,49,Verified,New
+C00334,61,Pune,Uttar Pradesh,63,Verified,Regular
+C00335,42,Hyderabad,West Bengal,111,Verified,Regular
+C00336,60,Pune,Maharashtra,66,Verified,Regular
+C00337,69,Bhopal,Rajasthan,47,Verified,Regular
+C00338,34,Lucknow,Maharashtra,80,Verified,Regular
+C00339,28,Bengaluru,Telangana,93,Verified,Regular
+C00340,68,Bhopal,Tamil Nadu,52,Verified,Regular
+C00341,51,Chennai,Telangana,59,Verified,Premium
+C00342,33,Jaipur,West Bengal,27,Verified,Regular
+C00343,50,Jaipur,Maharashtra,104,Verified,New
+C00344,45,Chennai,Tamil Nadu,105,Verified,Regular
+C00345,65,Chennai,Karnataka,21,Verified,New
+C00346,31,Chennai,Telangana,42,Verified,Regular
+C00347,70,Lucknow,Tamil Nadu,33,Verified,Regular
+C00348,67,Hyderabad,Tamil Nadu,111,Verified,Regular
+C00349,27,Bengaluru,Telangana,8,Verified,Regular
+C00350,26,Hyderabad,Maharashtra,25,Verified,Regular
+C00351,46,Delhi,Karnataka,38,Pending,Regular
+C00352,20,Hyderabad,Maharashtra,68,Verified,Regular
+C00353,33,Delhi,Delhi,30,Verified,Regular
+C00354,41,Mumbai,Tamil Nadu,65,Verified,Regular
+C00355,69,Jaipur,Rajasthan,90,Verified,Regular
+C00356,70,Mumbai,Uttar Pradesh,100,Pending,Regular
+C00357,26,Pune,West Bengal,12,Verified,New
+C00358,65,Jaipur,Rajasthan,17,Verified,Regular
+C00359,22,Jaipur,Maharashtra,12,Verified,Regular
+C00360,57,Chennai,Telangana,110,Verified,Regular
+C00361,62,Delhi,West Bengal,79,Verified,Regular
+C00362,65,Bhopal,Uttar Pradesh,64,Verified,New
+C00363,29,Lucknow,Maharashtra,95,Verified,New
+C00364,65,Kolkata,Uttar Pradesh,71,Verified,Regular
+C00365,24,Mumbai,Karnataka,29,Verified,Regular
+C00366,45,Mumbai,Delhi,62,Pending,Regular
+C00367,42,Hyderabad,Maharashtra,85,Verified,New
+C00368,34,Delhi,Maharashtra,5,Verified,New
+C00369,19,Lucknow,West Bengal,73,Verified,Regular
+C00370,58,Bengaluru,Karnataka,60,Verified,Regular
+C00371,35,Bengaluru,Rajasthan,9,Verified,New
+C00372,53,Bhopal,Rajasthan,32,Rejected,New
+C00373,39,Lucknow,Telangana,54,Verified,Regular
+C00374,37,Bengaluru,Karnataka,42,Verified,New
+C00375,64,Hyderabad,Rajasthan,35,Verified,Regular
+C00376,23,Pune,West Bengal,78,Verified,New
+C00377,57,Kolkata,Delhi,49,Verified,Regular
+C00378,57,Bhopal,Karnataka,60,Verified,Regular
+C00379,38,Lucknow,Tamil Nadu,96,Verified,Premium
+C00380,31,Bhopal,Maharashtra,12,Verified,Premium
+C00381,18,Mumbai,Delhi,44,Verified,Regular
+C00382,67,Bengaluru,Madhya Pradesh,9,Verified,New
+C00383,68,Pune,Telangana,112,Verified,Regular
+C00384,30,Mumbai,Telangana,23,Verified,Regular
+C00385,19,Hyderabad,Maharashtra,99,Verified,New
+C00386,24,Delhi,Uttar Pradesh,23,Verified,Regular
+C00387,21,Bhopal,Karnataka,39,Verified,Regular
+C00388,62,Mumbai,Madhya Pradesh,73,Verified,Regular
+C00389,65,Delhi,Tamil Nadu,100,Verified,Regular
+C00390,26,Delhi,Uttar Pradesh,22,Pending,Regular
+C00391,57,Delhi,Delhi,26,Verified,Regular
+C00392,27,Pune,Delhi,106,Verified,Premium
+C00393,37,Hyderabad,Uttar Pradesh,39,Pending,New
+C00394,49,Bhopal,Uttar Pradesh,26,Verified,New
+C00395,56,Bengaluru,Maharashtra,90,Verified,Regular
+C00396,64,Pune,Maharashtra,11,Verified,Regular
+C00397,20,Kolkata,Madhya Pradesh,105,Verified,Regular
+C00398,28,Kolkata,Telangana,106,Verified,New
+C00399,32,Jaipur,Madhya Pradesh,103,Verified,Premium
+C00400,34,Bengaluru,Uttar Pradesh,36,Verified,Regular
+C00401,70,Pune,Uttar Pradesh,14,Verified,Regular
+C00402,59,Lucknow,West Bengal,52,Verified,Regular
+C00403,34,Lucknow,West Bengal,41,Verified,Premium
+C00404,69,Kolkata,Maharashtra,116,Verified,Regular
+C00405,44,Kolkata,Maharashtra,76,Verified,Premium
+C00406,44,Lucknow,Telangana,114,Verified,New
+C00407,40,Kolkata,Rajasthan,91,Verified,Regular
+C00408,25,Bhopal,Uttar Pradesh,86,Verified,Regular
+C00409,67,Delhi,Maharashtra,14,Verified,Regular
+C00410,18,Hyderabad,Rajasthan,9,Verified,Regular
+C00411,27,Delhi,Maharashtra,6,Verified,Premium
+C00412,30,Mumbai,Tamil Nadu,72,Verified,New
+C00413,32,Chennai,Maharashtra,25,Verified,Regular
+C00414,24,Bengaluru,Uttar Pradesh,119,Verified,Premium
+C00415,18,Chennai,Telangana,16,Verified,Premium
+C00416,53,Chennai,Karnataka,114,Verified,Premium
+C00417,69,Kolkata,Telangana,81,Verified,Premium
+C00418,24,Bhopal,Delhi,13,Pending,New
+C00419,33,Lucknow,Maharashtra,8,Verified,Premium
+C00420,44,Hyderabad,West Bengal,48,Verified,Regular
+C00421,67,Hyderabad,Uttar Pradesh,41,Verified,Regular
+C00422,54,Jaipur,Madhya Pradesh,38,Verified,Regular
+C00423,58,Delhi,Maharashtra,64,Verified,Regular
+C00424,48,Pune,Karnataka,16,Verified,Regular
+C00425,40,Chennai,Telangana,16,Pending,Regular
+C00426,28,Delhi,Karnataka,84,Verified,New
+C00427,63,Kolkata,Uttar Pradesh,119,Pending,New
+C00428,60,Hyderabad,Delhi,33,Verified,Regular
+C00429,19,Delhi,Maharashtra,112,Pending,New
+C00430,55,Kolkata,Uttar Pradesh,42,Verified,Regular
+C00431,22,Delhi,Madhya Pradesh,41,Verified,Regular
+C00432,57,Kolkata,Karnataka,11,Verified,Regular
+C00433,61,Delhi,Telangana,51,Verified,New
+C00434,24,Chennai,Maharashtra,60,Verified,New
+C00435,40,Lucknow,Maharashtra,80,Verified,Regular
+C00436,24,Bengaluru,Madhya Pradesh,19,Verified,Regular
+C00437,48,Jaipur,Tamil Nadu,23,Verified,Regular
+C00438,67,Jaipur,Maharashtra,52,Verified,Regular
+C00439,22,Bhopal,Tamil Nadu,9,Pending,Regular
+C00440,39,Delhi,Maharashtra,18,Verified,Regular
+C00441,69,Jaipur,Maharashtra,76,Verified,New
+C00442,33,Bhopal,Maharashtra,115,Verified,Regular
+C00443,25,Jaipur,Madhya Pradesh,69,Verified,Regular
+C00444,43,Delhi,Uttar Pradesh,18,Verified,Regular
+C00445,44,Lucknow,Karnataka,119,Pending,Regular
+C00446,53,Delhi,Telangana,63,Verified,Regular
+C00447,34,Pune,West Bengal,87,Verified,Premium
+C00448,68,Chennai,Tamil Nadu,24,Verified,Regular
+C00449,45,Pune,Tamil Nadu,70,Verified,Regular
+C00450,33,Pune,Delhi,10,Verified,Premium
+C00451,68,Mumbai,Karnataka,76,Verified,Regular
+C00452,67,Pune,Rajasthan,25,Verified,Regular
+C00453,44,Bhopal,Uttar Pradesh,110,Verified,Premium
+C00454,19,Chennai,Rajasthan,7,Verified,New
+C00455,49,Bengaluru,Telangana,79,Pending,Regular
+C00456,47,Bhopal,Delhi,17,Verified,Regular
+C00457,25,Mumbai,Delhi,83,Verified,Regular
+C00458,51,Chennai,Telangana,60,Verified,Regular
+C00459,62,Pune,Maharashtra,117,Verified,New
+C00460,23,Chennai,Uttar Pradesh,79,Verified,Premium
+C00461,56,Bhopal,Uttar Pradesh,45,Verified,New
+C00462,25,Chennai,Maharashtra,11,Verified,Regular
+C00463,57,Bhopal,Rajasthan,72,Verified,Regular
+C00464,40,Mumbai,Karnataka,53,Verified,Regular
+C00465,18,Jaipur,Delhi,7,Verified,New
+C00466,69,Pune,Maharashtra,70,Verified,Regular
+C00467,26,Bengaluru,Maharashtra,26,Verified,Regular
+C00468,49,Bengaluru,Telangana,29,Verified,Regular
+C00469,27,Jaipur,Maharashtra,2,Verified,New
+C00470,67,Kolkata,Karnataka,45,Verified,New
+C00471,57,Kolkata,Maharashtra,27,Verified,Regular
+C00472,60,Mumbai,Tamil Nadu,9,Verified,New
+C00473,40,Pune,Rajasthan,53,Pending,Regular
+C00474,42,Bhopal,Delhi,27,Verified,New
+C00475,51,Mumbai,Maharashtra,17,Verified,Regular
+C00476,59,Chennai,Maharashtra,57,Verified,Premium
+C00477,62,Chennai,Karnataka,8,Verified,Regular
+C00478,18,Lucknow,Rajasthan,119,Verified,Premium
+C00479,53,Bengaluru,Maharashtra,57,Verified,Premium
+C00480,23,Chennai,Maharashtra,120,Rejected,Regular
+C00481,33,Jaipur,Madhya Pradesh,106,Verified,Regular
+C00482,61,Mumbai,Maharashtra,118,Verified,Premium
+C00483,31,Lucknow,Telangana,66,Verified,Premium
+C00484,60,Lucknow,Uttar Pradesh,51,Verified,Premium
+C00485,42,Jaipur,Maharashtra,87,Verified,Regular
+C00486,30,Kolkata,Delhi,10,Pending,Regular
+C00487,35,Jaipur,Karnataka,101,Verified,Premium
+C00488,46,Jaipur,Rajasthan,39,Verified,Premium
+C00489,58,Bhopal,Uttar Pradesh,1,Verified,Regular
+C00490,50,Chennai,Telangana,29,Verified,Premium
+C00491,67,Chennai,Tamil Nadu,30,Verified,Regular
+C00492,63,Kolkata,Rajasthan,2,Verified,Premium
+C00493,57,Delhi,Delhi,81,Verified,New
+C00494,49,Lucknow,Karnataka,12,Verified,Premium
+C00495,33,Jaipur,Rajasthan,102,Verified,New
+C00496,39,Kolkata,Delhi,55,Verified,Regular
+C00497,24,Hyderabad,Rajasthan,87,Pending,New
+C00498,37,Hyderabad,Tamil Nadu,41,Verified,Regular
+C00499,67,Chennai,Madhya Pradesh,16,Verified,Regular
+C00500,40,Kolkata,Maharashtra,22,Verified,Premium
+C00501,24,Jaipur,Madhya Pradesh,78,Verified,Regular
+C00502,52,Kolkata,Karnataka,86,Verified,Premium
+C00503,69,Bhopal,Maharashtra,33,Verified,Regular
+C00504,63,Bhopal,Rajasthan,43,Verified,New
+C00505,32,Jaipur,Maharashtra,114,Verified,Regular
+C00506,42,Hyderabad,Uttar Pradesh,103,Verified,Regular
+C00507,46,Pune,Delhi,50,Verified,Regular
+C00508,31,Chennai,Maharashtra,29,Verified,Regular
+C00509,32,Kolkata,Maharashtra,37,Verified,Regular
+C00510,30,Lucknow,Uttar Pradesh,65,Verified,Regular
+C00511,70,Hyderabad,Tamil Nadu,69,Verified,Premium
+C00512,57,Pune,Rajasthan,23,Verified,Regular
+C00513,62,Mumbai,Madhya Pradesh,8,Verified,Regular
+C00514,61,Jaipur,Uttar Pradesh,60,Verified,Regular
+C00515,68,Chennai,Maharashtra,96,Verified,New
+C00516,23,Chennai,West Bengal,19,Rejected,Regular
+C00517,64,Pune,Maharashtra,50,Verified,Regular
+C00518,21,Bengaluru,West Bengal,20,Verified,Regular
+C00519,43,Pune,Maharashtra,30,Verified,Regular
+C00520,49,Jaipur,Maharashtra,74,Verified,Regular
+C00521,36,Hyderabad,Tamil Nadu,35,Verified,New
+C00522,25,Delhi,West Bengal,32,Verified,Regular
+C00523,28,Hyderabad,Rajasthan,120,Verified,Premium
+C00524,61,Delhi,Madhya Pradesh,21,Verified,Regular
+C00525,34,Hyderabad,West Bengal,23,Verified,Regular
+C00526,34,Kolkata,Delhi,112,Pending,Regular
+C00527,66,Delhi,Maharashtra,67,Verified,Regular
+C00528,25,Jaipur,Telangana,6,Verified,Regular
+C00529,66,Bengaluru,Maharashtra,51,Pending,Premium
+C00530,66,Lucknow,Maharashtra,68,Verified,Regular
+C00531,49,Jaipur,Maharashtra,31,Verified,Regular
+C00532,26,Bengaluru,Madhya Pradesh,66,Verified,Regular
+C00533,26,Pune,Maharashtra,78,Verified,Regular
+C00534,33,Delhi,Tamil Nadu,31,Verified,Regular
+C00535,48,Mumbai,Maharashtra,98,Verified,New
+C00536,26,Bhopal,West Bengal,55,Verified,Premium
+C00537,42,Lucknow,Maharashtra,116,Verified,Regular
+C00538,24,Delhi,Uttar Pradesh,11,Verified,Regular
+C00539,46,Bengaluru,Uttar Pradesh,39,Verified,New
+C00540,19,Delhi,Madhya Pradesh,87,Verified,Regular
+C00541,55,Hyderabad,Karnataka,108,Pending,New
+C00542,20,Bengaluru,Delhi,27,Verified,Regular
+C00543,28,Hyderabad,Karnataka,118,Verified,Regular
+C00544,27,Pune,Rajasthan,24,Verified,Regular
+C00545,62,Delhi,Karnataka,50,Verified,Premium
+C00546,20,Lucknow,Uttar Pradesh,38,Verified,Regular
+C00547,40,Jaipur,Delhi,51,Pending,Regular
+C00548,49,Jaipur,Maharashtra,109,Verified,Premium
+C00549,45,Delhi,Karnataka,88,Verified,Regular
+C00550,54,Jaipur,Rajasthan,96,Verified,Regular
+C00551,60,Lucknow,West Bengal,31,Verified,Regular
+C00552,38,Delhi,Telangana,114,Verified,Regular
+C00553,61,Jaipur,West Bengal,53,Verified,Premium
+C00554,34,Hyderabad,West Bengal,79,Verified,Regular
+C00555,70,Jaipur,Maharashtra,84,Verified,Premium
+C00556,44,Chennai,Maharashtra,80,Verified,Regular
+C00557,57,Lucknow,Delhi,73,Verified,Regular
+C00558,64,Delhi,Karnataka,58,Verified,Regular
+C00559,60,Hyderabad,Maharashtra,78,Verified,Regular
+C00560,63,Bengaluru,Delhi,109,Verified,Premium
+C00561,46,Bengaluru,Tamil Nadu,47,Pending,Regular
+C00562,20,Hyderabad,Delhi,62,Verified,Regular
+C00563,44,Hyderabad,Rajasthan,22,Verified,Regular
+C00564,27,Delhi,Delhi,43,Verified,Regular
+C00565,65,Jaipur,Maharashtra,93,Pending,Premium
+C00566,30,Pune,West Bengal,77,Verified,New
+C00567,30,Lucknow,Karnataka,26,Verified,New
+C00568,31,Jaipur,Telangana,66,Verified,Regular
+C00569,52,Delhi,Telangana,98,Verified,New
+C00570,48,Mumbai,Karnataka,15,Verified,Premium
+C00571,68,Chennai,Rajasthan,8,Verified,Regular
+C00572,40,Chennai,West Bengal,48,Verified,Regular
+C00573,32,Bengaluru,Karnataka,79,Verified,Regular
+C00574,20,Jaipur,West Bengal,38,Verified,Regular
+C00575,18,Pune,Rajasthan,99,Verified,Premium
+C00576,37,Jaipur,Maharashtra,102,Verified,Regular
+C00577,67,Delhi,Maharashtra,64,Rejected,New
+C00578,45,Lucknow,Madhya Pradesh,46,Verified,Regular
+C00579,65,Bengaluru,Tamil Nadu,6,Verified,Premium
+C00580,23,Chennai,Telangana,99,Verified,Premium
+C00581,22,Chennai,Maharashtra,108,Verified,Regular
+C00582,62,Lucknow,Uttar Pradesh,54,Verified,Regular
+C00583,23,Bengaluru,Rajasthan,62,Verified,New
+C00584,20,Bengaluru,Maharashtra,91,Verified,Regular
+C00585,39,Hyderabad,Tamil Nadu,84,Verified,New
+C00586,67,Hyderabad,Rajasthan,17,Pending,Regular
+C00587,54,Delhi,Karnataka,81,Verified,Premium
+C00588,23,Delhi,Madhya Pradesh,111,Verified,New
+C00589,62,Bengaluru,Uttar Pradesh,91,Verified,Regular
+C00590,62,Chennai,Uttar Pradesh,58,Verified,New
+C00591,60,Hyderabad,Maharashtra,63,Verified,Regular
+C00592,65,Hyderabad,Maharashtra,32,Verified,New
+C00593,30,Jaipur,Maharashtra,80,Verified,Regular
+C00594,69,Bengaluru,West Bengal,29,Verified,Premium
+C00595,34,Bhopal,Uttar Pradesh,42,Verified,New
+C00596,60,Jaipur,Telangana,32,Verified,Premium
+C00597,48,Delhi,Maharashtra,41,Pending,New
+C00598,59,Hyderabad,West Bengal,45,Verified,Regular
+C00599,51,Delhi,Rajasthan,10,Verified,Regular
+C00600,52,Bengaluru,Rajasthan,87,Verified,Premium
+C00601,50,Hyderabad,Telangana,53,Verified,New
+C00602,59,Delhi,Madhya Pradesh,114,Verified,New
+C00603,57,Mumbai,Maharashtra,22,Verified,Regular
+C00604,25,Chennai,Tamil Nadu,81,Pending,Regular
+C00605,61,Jaipur,West Bengal,22,Verified,Regular
+C00606,46,Hyderabad,Maharashtra,66,Verified,New
+C00607,35,Lucknow,Tamil Nadu,59,Verified,Regular
+C00608,45,Hyderabad,Maharashtra,54,Verified,Regular
+C00609,69,Bhopal,West Bengal,79,Verified,Regular
+C00610,63,Bengaluru,Delhi,100,Verified,Regular
+C00611,62,Pune,Karnataka,39,Verified,Regular
+C00612,42,Jaipur,Karnataka,102,Verified,Regular
+C00613,59,Mumbai,West Bengal,23,Verified,Premium
+C00614,38,Bhopal,Telangana,36,Verified,Regular
+C00615,54,Hyderabad,Maharashtra,38,Verified,New
+C00616,51,Chennai,Rajasthan,115,Verified,Premium
+C00617,31,Kolkata,Rajasthan,15,Verified,Regular
+C00618,32,Kolkata,Delhi,48,Verified,Regular
+C00619,21,Mumbai,Madhya Pradesh,51,Verified,Regular
+C00620,25,Lucknow,Delhi,97,Verified,Regular
+C00621,40,Kolkata,Maharashtra,59,Verified,Regular
+C00622,43,Bhopal,Maharashtra,117,Verified,Regular
+C00623,26,Chennai,Karnataka,89,Verified,Regular
+C00624,40,Kolkata,Uttar Pradesh,85,Verified,New
+C00625,50,Chennai,Karnataka,91,Verified,Premium
+C00626,30,Lucknow,West Bengal,20,Verified,Regular
+C00627,35,Lucknow,Tamil Nadu,54,Verified,Regular
+C00628,37,Bhopal,Maharashtra,71,Verified,Regular
+C00629,44,Pune,Tamil Nadu,26,Verified,Regular
+C00630,37,Jaipur,Maharashtra,15,Verified,Regular
+C00631,57,Hyderabad,Tamil Nadu,17,Verified,Regular
+C00632,35,Chennai,Maharashtra,95,Verified,Premium
+C00633,40,Jaipur,Maharashtra,79,Verified,Regular
+C00634,38,Mumbai,Karnataka,34,Verified,Regular
+C00635,27,Jaipur,Rajasthan,89,Verified,Regular
+C00636,54,Mumbai,Maharashtra,84,Verified,Regular
+C00637,30,Pune,Karnataka,98,Verified,Regular
+C00638,33,Chennai,Tamil Nadu,110,Verified,New
+C00639,60,Chennai,Delhi,106,Verified,Regular
+C00640,68,Chennai,Madhya Pradesh,22,Verified,Regular
+C00641,53,Chennai,Rajasthan,93,Verified,Regular
+C00642,66,Chennai,Karnataka,48,Verified,Regular
+C00643,63,Chennai,West Bengal,49,Verified,Regular
+C00644,43,Pune,West Bengal,78,Verified,Regular
+C00645,58,Jaipur,West Bengal,73,Verified,Regular
+C00646,35,Pune,Maharashtra,51,Verified,Regular
+C00647,42,Kolkata,Uttar Pradesh,120,Verified,Regular
+C00648,46,Lucknow,Madhya Pradesh,21,Verified,Regular
+C00649,68,Bhopal,Madhya Pradesh,12,Verified,Regular
+C00650,62,Delhi,Madhya Pradesh,4,Verified,New
+C00651,43,Jaipur,Madhya Pradesh,98,Verified,Regular
+C00652,52,Bengaluru,Rajasthan,49,Verified,Regular
+C00653,28,Delhi,Maharashtra,53,Verified,Regular
+C00654,60,Jaipur,Tamil Nadu,78,Verified,Premium
+C00655,47,Mumbai,Karnataka,53,Verified,Regular
+C00656,46,Lucknow,Karnataka,69,Verified,Premium
+C00657,58,Jaipur,Uttar Pradesh,8,Pending,Premium
+C00658,51,Bhopal,Uttar Pradesh,19,Verified,Regular
+C00659,21,Kolkata,Maharashtra,112,Verified,Regular
+C00660,33,Lucknow,Rajasthan,55,Verified,Regular
+C00661,27,Delhi,Delhi,21,Verified,Regular
+C00662,56,Lucknow,Karnataka,45,Verified,Regular
+C00663,19,Delhi,Uttar Pradesh,41,Verified,Regular
+C00664,28,Hyderabad,Tamil Nadu,33,Verified,Regular
+C00665,49,Delhi,Maharashtra,36,Verified,Regular
+C00666,54,Chennai,Tamil Nadu,88,Verified,Regular
+C00667,44,Jaipur,Karnataka,13,Verified,Regular
+C00668,63,Bengaluru,Uttar Pradesh,38,Verified,Premium
+C00669,66,Lucknow,Rajasthan,57,Verified,Regular
+C00670,25,Kolkata,West Bengal,65,Verified,Regular
+C00671,68,Kolkata,Telangana,106,Verified,Premium
+C00672,50,Bhopal,West Bengal,111,Verified,Regular
+C00673,51,Chennai,Madhya Pradesh,36,Verified,Regular
+C00674,23,Hyderabad,West Bengal,65,Verified,Regular
+C00675,50,Bhopal,Tamil Nadu,3,Verified,New
+C00676,56,Pune,Karnataka,75,Verified,Premium
+C00677,48,Kolkata,Maharashtra,19,Verified,Regular
+C00678,22,Bengaluru,Telangana,9,Verified,Regular
+C00679,45,Bengaluru,West Bengal,81,Verified,Regular
+C00680,67,Delhi,Maharashtra,22,Verified,Regular
+C00681,56,Bengaluru,Delhi,58,Verified,Regular
+C00682,25,Delhi,Rajasthan,13,Verified,Regular
+C00683,68,Jaipur,Telangana,90,Verified,Regular
+C00684,68,Mumbai,Tamil Nadu,92,Verified,New
+C00685,26,Kolkata,Maharashtra,69,Verified,Regular
+C00686,60,Bhopal,Tamil Nadu,101,Verified,Premium
+C00687,39,Jaipur,Rajasthan,53,Verified,Regular
+C00688,49,Chennai,Karnataka,23,Verified,Regular
+C00689,41,Mumbai,Rajasthan,19,Verified,Regular
+C00690,59,Lucknow,Karnataka,27,Verified,Regular
+C00691,70,Mumbai,Telangana,25,Verified,Regular
+C00692,60,Kolkata,Maharashtra,39,Verified,Premium
+C00693,67,Kolkata,Uttar Pradesh,26,Verified,New
+C00694,68,Delhi,Karnataka,71,Verified,Premium
+C00695,22,Jaipur,Maharashtra,18,Verified,Premium
+C00696,31,Delhi,Maharashtra,75,Verified,Regular
+C00697,56,Bengaluru,Maharashtra,41,Verified,Regular
+C00698,49,Lucknow,Rajasthan,83,Verified,Regular
+C00699,20,Bhopal,Rajasthan,62,Verified,Regular
+C00700,23,Bengaluru,Telangana,109,Verified,Regular
+C00701,45,Bhopal,West Bengal,53,Verified,New
+C00702,50,Bhopal,Telangana,36,Verified,Premium
+C00703,26,Jaipur,Karnataka,71,Verified,Regular
+C00704,27,Delhi,Tamil Nadu,80,Verified,Regular
+C00705,24,Bengaluru,Telangana,53,Verified,Regular
+C00706,47,Kolkata,Uttar Pradesh,68,Verified,Regular
+C00707,18,Bhopal,Tamil Nadu,57,Verified,Regular
+C00708,48,Lucknow,Telangana,37,Verified,Regular
+C00709,43,Chennai,Maharashtra,38,Verified,Regular
+C00710,42,Bengaluru,Rajasthan,109,Verified,Premium
+C00711,54,Bhopal,Karnataka,82,Verified,Regular
+C00712,45,Bengaluru,Madhya Pradesh,12,Verified,Premium
+C00713,56,Hyderabad,Tamil Nadu,116,Rejected,Regular
+C00714,58,Bhopal,West Bengal,86,Verified,Regular
+C00715,66,Pune,Madhya Pradesh,7,Verified,Regular
+C00716,60,Bengaluru,Tamil Nadu,88,Verified,New
+C00717,45,Mumbai,Delhi,71,Verified,Premium
+C00718,44,Chennai,Rajasthan,110,Rejected,Regular
+C00719,30,Bhopal,Maharashtra,59,Verified,Regular
+C00720,49,Chennai,Tamil Nadu,63,Verified,Regular
+C00721,25,Kolkata,Madhya Pradesh,38,Verified,Regular
+C00722,67,Bengaluru,Tamil Nadu,39,Verified,Regular
+C00723,62,Jaipur,West Bengal,75,Verified,Regular
+C00724,24,Jaipur,Maharashtra,100,Verified,Premium
+C00725,59,Kolkata,Karnataka,107,Verified,Regular
+C00726,24,Jaipur,Telangana,93,Verified,New
+C00727,56,Pune,Maharashtra,74,Verified,Regular
+C00728,22,Hyderabad,Delhi,61,Verified,New
+C00729,43,Jaipur,Tamil Nadu,41,Verified,Premium
+C00730,52,Lucknow,Tamil Nadu,93,Verified,Regular
+C00731,56,Lucknow,Uttar Pradesh,39,Verified,Regular
+C00732,40,Bengaluru,Delhi,33,Verified,Regular
+C00733,66,Kolkata,Uttar Pradesh,105,Verified,Premium
+C00734,59,Mumbai,Tamil Nadu,71,Verified,Regular
+C00735,29,Pune,West Bengal,43,Verified,Premium
+C00736,53,Pune,Maharashtra,104,Pending,New
+C00737,56,Hyderabad,Karnataka,116,Verified,Premium
+C00738,35,Bhopal,Madhya Pradesh,39,Verified,Regular
+C00739,57,Lucknow,Karnataka,63,Pending,Regular
+C00740,65,Mumbai,Maharashtra,59,Verified,Regular
+C00741,61,Bengaluru,Rajasthan,85,Verified,New
+C00742,58,Bengaluru,West Bengal,115,Verified,Premium
+C00743,51,Lucknow,Uttar Pradesh,66,Verified,Premium
+C00744,32,Pune,Tamil Nadu,96,Verified,Regular
+C00745,60,Jaipur,Maharashtra,72,Verified,Premium
+C00746,37,Lucknow,Maharashtra,107,Verified,New
+C00747,46,Jaipur,Tamil Nadu,49,Verified,New
+C00748,34,Mumbai,Karnataka,47,Pending,New
+C00749,34,Delhi,Madhya Pradesh,51,Pending,Regular
+C00750,26,Hyderabad,Delhi,120,Pending,New
+C00751,68,Hyderabad,Uttar Pradesh,74,Verified,Regular
+C00752,25,Jaipur,Karnataka,19,Verified,New
+C00753,22,Delhi,Delhi,5,Verified,Regular
+C00754,67,Hyderabad,Karnataka,63,Verified,Regular
+C00755,47,Bengaluru,Delhi,97,Verified,Regular
+C00756,41,Delhi,Tamil Nadu,58,Verified,Regular
+C00757,57,Delhi,Telangana,68,Verified,Regular
+C00758,38,Delhi,Maharashtra,96,Verified,Regular
+C00759,24,Pune,Maharashtra,62,Verified,Regular
+C00760,56,Chennai,Maharashtra,110,Verified,Regular
+C00761,27,Chennai,Delhi,77,Verified,Regular
+C00762,47,Chennai,Delhi,88,Pending,New
+C00763,68,Jaipur,Delhi,94,Verified,Regular
+C00764,67,Lucknow,Maharashtra,76,Pending,Premium
+C00765,37,Pune,Telangana,7,Verified,Regular
+C00766,59,Kolkata,Maharashtra,52,Verified,Premium
+C00767,50,Jaipur,Telangana,17,Verified,Premium
+C00768,43,Kolkata,Telangana,62,Verified,New
+C00769,25,Delhi,Tamil Nadu,18,Verified,Regular
+C00770,37,Bhopal,Maharashtra,62,Verified,Regular
+C00771,52,Delhi,Telangana,42,Verified,Regular
+C00772,70,Chennai,Karnataka,3,Verified,New
+C00773,18,Kolkata,Tamil Nadu,15,Verified,Premium
+C00774,56,Chennai,Maharashtra,61,Verified,Regular
+C00775,62,Bengaluru,Tamil Nadu,10,Verified,Regular
+C00776,68,Bhopal,Madhya Pradesh,103,Verified,Regular
+C00777,40,Mumbai,Telangana,92,Verified,Regular
+C00778,24,Bengaluru,Delhi,86,Verified,Regular
+C00779,32,Bhopal,Rajasthan,21,Verified,Premium
+C00780,63,Jaipur,Delhi,96,Verified,Regular
+C00781,64,Mumbai,Delhi,77,Rejected,Regular
+C00782,51,Jaipur,Delhi,47,Rejected,Regular
+C00783,24,Bhopal,Uttar Pradesh,1,Verified,Regular
+C00784,24,Mumbai,Madhya Pradesh,64,Verified,Regular
+C00785,43,Chennai,Maharashtra,96,Verified,New
+C00786,49,Chennai,West Bengal,5,Verified,New
+C00787,19,Delhi,West Bengal,7,Verified,Regular
+C00788,54,Bengaluru,West Bengal,46,Verified,Premium
+C00789,46,Delhi,Maharashtra,62,Verified,Regular
+C00790,18,Delhi,Madhya Pradesh,57,Verified,Regular
+C00791,23,Chennai,Rajasthan,52,Verified,Regular
+C00792,42,Chennai,Maharashtra,31,Verified,Premium
+C00793,56,Bengaluru,Telangana,8,Verified,Regular
+C00794,61,Bengaluru,Madhya Pradesh,4,Verified,New
+C00795,40,Delhi,Tamil Nadu,12,Verified,Regular
+C00796,33,Jaipur,Karnataka,83,Verified,Regular
+C00797,69,Bengaluru,Uttar Pradesh,95,Verified,Regular
+C00798,42,Bhopal,West Bengal,53,Verified,Regular
+C00799,34,Pune,Maharashtra,10,Verified,New
+C00800,41,Lucknow,Tamil Nadu,50,Verified,Regular
+C00801,18,Kolkata,Delhi,119,Verified,Regular
+C00802,34,Bengaluru,Telangana,30,Verified,Regular
+C00803,45,Kolkata,Tamil Nadu,59,Verified,Regular
+C00804,66,Bengaluru,Madhya Pradesh,65,Verified,Regular
+C00805,57,Delhi,Telangana,40,Verified,Regular
+C00806,59,Bengaluru,Delhi,53,Verified,New
+C00807,46,Bengaluru,Tamil Nadu,57,Verified,Regular
+C00808,23,Delhi,Madhya Pradesh,57,Verified,Regular
+C00809,38,Mumbai,Tamil Nadu,87,Verified,Regular
+C00810,70,Bhopal,Telangana,70,Verified,Premium
+C00811,20,Pune,West Bengal,7,Verified,Premium
+C00812,64,Chennai,West Bengal,1,Verified,Regular
+C00813,54,Bhopal,Karnataka,50,Verified,New
+C00814,33,Bengaluru,Madhya Pradesh,109,Verified,Regular
+C00815,59,Chennai,Maharashtra,5,Verified,Regular
+C00816,62,Lucknow,Maharashtra,9,Verified,Regular
+C00817,20,Kolkata,Tamil Nadu,82,Verified,Premium
+C00818,23,Hyderabad,Madhya Pradesh,55,Verified,Premium
+C00819,53,Bengaluru,Telangana,28,Verified,Regular
+C00820,70,Mumbai,Maharashtra,25,Verified,Regular
+C00821,19,Mumbai,West Bengal,80,Verified,New
+C00822,53,Delhi,Rajasthan,63,Verified,Regular
+C00823,25,Jaipur,Uttar Pradesh,77,Verified,New
+C00824,52,Kolkata,Delhi,34,Verified,Premium
+C00825,51,Chennai,Maharashtra,64,Verified,Premium
+C00826,22,Jaipur,Maharashtra,104,Verified,Regular
+C00827,54,Delhi,Delhi,38,Verified,Regular
+C00828,65,Bengaluru,West Bengal,48,Verified,Regular
+C00829,63,Hyderabad,Delhi,20,Verified,Regular
+C00830,19,Bhopal,Tamil Nadu,77,Verified,Regular
+C00831,31,Kolkata,Telangana,4,Verified,New
+C00832,30,Lucknow,Delhi,30,Verified,Regular
+C00833,42,Bengaluru,Uttar Pradesh,86,Verified,New
+C00834,25,Lucknow,Karnataka,3,Verified,Regular
+C00835,63,Mumbai,Karnataka,119,Verified,Regular
+C00836,59,Bengaluru,Uttar Pradesh,49,Verified,Regular
+C00837,60,Pune,Uttar Pradesh,48,Verified,Regular
+C00838,28,Mumbai,Maharashtra,65,Verified,New
+C00839,18,Lucknow,Karnataka,77,Verified,Regular
+C00840,66,Lucknow,Rajasthan,56,Verified,Regular
+C00841,33,Pune,Rajasthan,107,Verified,New
+C00842,52,Hyderabad,Madhya Pradesh,116,Verified,Regular
+C00843,66,Mumbai,Maharashtra,25,Verified,Regular
+C00844,19,Kolkata,Maharashtra,85,Verified,Regular
+C00845,18,Pune,Uttar Pradesh,37,Verified,Regular
+C00846,18,Jaipur,Delhi,120,Verified,Regular
+C00847,26,Kolkata,Delhi,31,Pending,Regular
+C00848,20,Delhi,West Bengal,36,Verified,New
+C00849,61,Delhi,West Bengal,86,Verified,New
+C00850,50,Jaipur,Maharashtra,95,Verified,New
+C00851,69,Delhi,Delhi,16,Rejected,Premium
+C00852,60,Bhopal,Maharashtra,67,Verified,Premium
+C00853,69,Delhi,Karnataka,42,Verified,Regular
+C00854,30,Jaipur,West Bengal,74,Verified,New
+C00855,33,Bhopal,Tamil Nadu,67,Verified,Regular
+C00856,63,Chennai,Maharashtra,119,Verified,Regular
+C00857,30,Mumbai,Tamil Nadu,113,Verified,Regular
+C00858,21,Lucknow,Telangana,79,Verified,New
+C00859,53,Delhi,Telangana,82,Verified,Premium
+C00860,60,Pune,West Bengal,108,Verified,New
+C00861,69,Bhopal,Maharashtra,23,Verified,New
+C00862,67,Jaipur,Maharashtra,88,Verified,Premium
+C00863,24,Mumbai,Maharashtra,93,Verified,Regular
+C00864,58,Lucknow,Karnataka,16,Verified,Regular
+C00865,62,Delhi,Madhya Pradesh,106,Verified,Regular
+C00866,55,Jaipur,Maharashtra,84,Verified,Premium
+C00867,61,Kolkata,Rajasthan,42,Verified,New
+C00868,62,Bengaluru,Uttar Pradesh,59,Verified,Regular
+C00869,41,Chennai,Madhya Pradesh,59,Verified,Regular
+C00870,20,Delhi,West Bengal,111,Verified,New
+C00871,42,Bhopal,Rajasthan,117,Verified,Regular
+C00872,28,Bengaluru,Tamil Nadu,97,Verified,Regular
+C00873,24,Hyderabad,Rajasthan,79,Verified,Regular
+C00874,24,Pune,Telangana,13,Verified,Regular
+C00875,54,Kolkata,Rajasthan,110,Verified,Regular
+C00876,44,Pune,Maharashtra,17,Verified,Regular
+C00877,46,Pune,Madhya Pradesh,21,Verified,Regular
+C00878,57,Pune,Karnataka,9,Verified,Regular
+C00879,47,Lucknow,West Bengal,114,Verified,Regular
+C00880,51,Hyderabad,Maharashtra,60,Verified,Regular
+C00881,22,Lucknow,Delhi,29,Verified,Regular
+C00882,63,Jaipur,Madhya Pradesh,10,Verified,Regular
+C00883,41,Bhopal,Uttar Pradesh,50,Verified,New
+C00884,26,Bhopal,Karnataka,87,Pending,Regular
+C00885,61,Jaipur,Delhi,120,Verified,New
+C00886,56,Bengaluru,Uttar Pradesh,67,Verified,Regular
+C00887,20,Jaipur,Madhya Pradesh,73,Verified,Premium
+C00888,28,Jaipur,Delhi,101,Verified,Regular
+C00889,18,Bengaluru,West Bengal,109,Verified,Regular
+C00890,32,Kolkata,Karnataka,34,Verified,Regular
+C00891,23,Bengaluru,Rajasthan,120,Pending,Regular
+C00892,55,Pune,Tamil Nadu,63,Verified,Regular
+C00893,45,Jaipur,Delhi,112,Verified,Regular
+C00894,69,Delhi,Telangana,15,Verified,Regular
+C00895,57,Hyderabad,Maharashtra,12,Verified,New
+C00896,50,Jaipur,Rajasthan,107,Verified,Regular
+C00897,44,Chennai,Maharashtra,81,Verified,Regular
+C00898,20,Bhopal,Madhya Pradesh,22,Verified,Regular
+C00899,21,Mumbai,West Bengal,108,Verified,Premium
+C00900,50,Jaipur,Uttar Pradesh,13,Verified,Regular
+C00901,18,Lucknow,Madhya Pradesh,82,Verified,Regular
+C00902,20,Bhopal,Delhi,25,Verified,New
+C00903,29,Delhi,Maharashtra,9,Verified,Regular
+C00904,64,Bhopal,Rajasthan,97,Verified,Regular
+C00905,42,Hyderabad,Delhi,102,Verified,Premium
+C00906,55,Hyderabad,Delhi,13,Verified,Regular
+C00907,39,Hyderabad,Tamil Nadu,12,Verified,New
+C00908,27,Kolkata,Madhya Pradesh,74,Verified,Regular
+C00909,37,Kolkata,Rajasthan,4,Verified,Premium
+C00910,22,Chennai,Maharashtra,90,Verified,Regular
+C00911,58,Mumbai,Delhi,110,Pending,Regular
+C00912,27,Bhopal,Telangana,91,Verified,Regular
+C00913,37,Bengaluru,West Bengal,28,Verified,Regular
+C00914,69,Mumbai,Delhi,23,Verified,Regular
+C00915,49,Pune,Maharashtra,82,Verified,New
+C00916,42,Chennai,Maharashtra,8,Verified,Regular
+C00917,46,Kolkata,Telangana,65,Verified,Premium
+C00918,59,Lucknow,Karnataka,54,Verified,Premium
+C00919,31,Mumbai,West Bengal,90,Verified,Regular
+C00920,51,Bengaluru,Madhya Pradesh,25,Verified,New
+C00921,64,Pune,Delhi,92,Verified,Regular
+C00922,48,Jaipur,Rajasthan,84,Verified,Regular
+C00923,41,Kolkata,West Bengal,29,Verified,Regular
+C00924,25,Hyderabad,Madhya Pradesh,43,Verified,Premium
+C00925,31,Kolkata,Madhya Pradesh,8,Verified,Regular
+C00926,68,Bhopal,Delhi,54,Verified,Regular
+C00927,46,Chennai,Rajasthan,32,Verified,Regular
+C00928,33,Lucknow,Maharashtra,14,Verified,Regular
+C00929,40,Jaipur,Delhi,68,Verified,Premium
+C00930,48,Hyderabad,Karnataka,69,Verified,Regular
+C00931,46,Bengaluru,Madhya Pradesh,11,Rejected,New
+C00932,55,Jaipur,Maharashtra,23,Verified,New
+C00933,31,Bengaluru,Telangana,10,Verified,Premium
+C00934,52,Hyderabad,Telangana,82,Verified,Regular
+C00935,41,Bengaluru,Uttar Pradesh,41,Verified,Regular
+C00936,67,Kolkata,Karnataka,9,Verified,Regular
+C00937,26,Bengaluru,Delhi,23,Verified,Regular
+C00938,25,Kolkata,Maharashtra,118,Verified,Regular
+C00939,42,Bhopal,Madhya Pradesh,31,Verified,Premium
+C00940,44,Lucknow,Delhi,83,Verified,New
+C00941,54,Bhopal,Karnataka,57,Verified,Regular
+C00942,39,Mumbai,Tamil Nadu,22,Verified,Regular
+C00943,66,Chennai,Delhi,37,Verified,Regular
+C00944,43,Bengaluru,West Bengal,2,Verified,Regular
+C00945,24,Bhopal,Karnataka,90,Verified,Premium
+C00946,24,Jaipur,Delhi,41,Verified,New
+C00947,69,Hyderabad,Karnataka,60,Verified,Regular
+C00948,25,Pune,Madhya Pradesh,19,Verified,Regular
+C00949,68,Kolkata,Madhya Pradesh,99,Verified,New
+C00950,32,Chennai,Maharashtra,27,Verified,Regular
+C00951,22,Chennai,Tamil Nadu,68,Verified,Premium
+C00952,34,Mumbai,Uttar Pradesh,105,Verified,New
+C00953,50,Chennai,Delhi,86,Verified,New
+C00954,40,Hyderabad,West Bengal,73,Verified,Premium
+C00955,59,Lucknow,West Bengal,107,Verified,New
+C00956,50,Lucknow,Rajasthan,22,Verified,New
+C00957,39,Jaipur,Karnataka,116,Verified,Premium
+C00958,51,Mumbai,Rajasthan,67,Verified,Premium
+C00959,69,Lucknow,West Bengal,50,Verified,Regular
+C00960,39,Hyderabad,Uttar Pradesh,31,Verified,Regular
+C00961,26,Chennai,Delhi,90,Verified,Premium
+C00962,39,Bhopal,West Bengal,118,Verified,Regular
+C00963,62,Lucknow,Uttar Pradesh,83,Verified,Regular
+C00964,29,Mumbai,Karnataka,4,Verified,Regular
+C00965,68,Hyderabad,Rajasthan,57,Verified,Regular
+C00966,49,Jaipur,Maharashtra,88,Verified,Regular
+C00967,49,Pune,Rajasthan,48,Verified,Regular
+C00968,34,Bengaluru,West Bengal,93,Verified,Regular
+C00969,66,Pune,Delhi,85,Verified,Regular
+C00970,19,Lucknow,Maharashtra,9,Verified,Regular
+C00971,33,Bengaluru,Rajasthan,67,Verified,Regular
+C00972,40,Jaipur,Karnataka,21,Verified,Regular
+C00973,43,Jaipur,Tamil Nadu,59,Verified,Regular
+C00974,43,Lucknow,Maharashtra,47,Rejected,New
+C00975,25,Bengaluru,Madhya Pradesh,97,Pending,Regular
+C00976,29,Bengaluru,Maharashtra,105,Verified,Regular
+C00977,23,Pune,Madhya Pradesh,56,Verified,Regular
+C00978,48,Pune,Delhi,65,Verified,Regular
+C00979,36,Chennai,Karnataka,76,Verified,Regular
+C00980,47,Jaipur,West Bengal,79,Verified,Regular
+C00981,49,Jaipur,West Bengal,77,Verified,New
+C00982,55,Bengaluru,Rajasthan,94,Verified,New
+C00983,46,Jaipur,Madhya Pradesh,118,Verified,Regular
+C00984,52,Bengaluru,Uttar Pradesh,100,Verified,Regular
+C00985,49,Chennai,Delhi,17,Verified,Regular
+C00986,52,Mumbai,Telangana,58,Verified,Regular
+C00987,50,Hyderabad,Madhya Pradesh,56,Verified,Premium
+C00988,34,Bhopal,Maharashtra,62,Verified,New
+C00989,31,Chennai,Uttar Pradesh,64,Pending,Regular
+C00990,59,Jaipur,Maharashtra,87,Verified,Regular
+C00991,36,Delhi,Maharashtra,51,Verified,Regular
+C00992,47,Kolkata,Tamil Nadu,32,Verified,Premium
+C00993,28,Hyderabad,Uttar Pradesh,55,Pending,Regular
+C00994,40,Jaipur,West Bengal,103,Verified,Premium
+C00995,46,Bhopal,Delhi,38,Verified,Regular
+C00996,51,Pune,Karnataka,3,Verified,Regular
+C00997,45,Delhi,Uttar Pradesh,118,Verified,New
+C00998,37,Chennai,Madhya Pradesh,24,Verified,Premium
+C00999,68,Delhi,Rajasthan,73,Verified,Regular
+C01000,45,Chennai,Maharashtra,97,Verified,New
+C01001,60,Mumbai,West Bengal,33,Verified,New
+C01002,57,Kolkata,Uttar Pradesh,41,Verified,Regular
+C01003,47,Hyderabad,West Bengal,34,Verified,New
+C01004,64,Bengaluru,Maharashtra,18,Verified,Regular
+C01005,24,Mumbai,Tamil Nadu,19,Verified,Regular
+C01006,66,Lucknow,Karnataka,23,Verified,Regular
+C01007,63,Lucknow,Karnataka,55,Verified,Regular
+C01008,44,Lucknow,Rajasthan,64,Verified,Regular
+C01009,56,Mumbai,Maharashtra,2,Verified,Premium
+C01010,45,Hyderabad,Maharashtra,102,Verified,Premium
+C01011,32,Bhopal,Telangana,82,Verified,Regular
+C01012,60,Pune,Rajasthan,9,Verified,Regular
+C01013,31,Delhi,West Bengal,102,Verified,Regular
+C01014,34,Delhi,Maharashtra,4,Verified,Premium
+C01015,45,Bengaluru,Maharashtra,68,Verified,Regular
+C01016,62,Bhopal,Delhi,56,Verified,Regular
+C01017,38,Delhi,Telangana,61,Verified,Premium
+C01018,44,Bhopal,Maharashtra,115,Verified,New
+C01019,20,Kolkata,Rajasthan,112,Verified,Regular
+C01020,24,Bhopal,Rajasthan,34,Pending,New
+C01021,20,Lucknow,Karnataka,70,Pending,Regular
+C01022,21,Hyderabad,Karnataka,116,Verified,Regular
+C01023,64,Lucknow,Telangana,88,Verified,Premium
+C01024,62,Delhi,Uttar Pradesh,107,Verified,Regular
+C01025,61,Bengaluru,Tamil Nadu,53,Verified,New
+C01026,20,Bengaluru,Rajasthan,34,Verified,Regular
+C01027,22,Delhi,Tamil Nadu,62,Verified,Regular
+C01028,32,Mumbai,West Bengal,99,Verified,Regular
+C01029,47,Delhi,Maharashtra,112,Pending,Regular
+C01030,35,Delhi,Karnataka,83,Verified,Regular
+C01031,43,Hyderabad,Uttar Pradesh,85,Verified,Regular
+C01032,27,Mumbai,Rajasthan,62,Verified,New
+C01033,56,Mumbai,Rajasthan,39,Verified,New
+C01034,34,Bhopal,Madhya Pradesh,51,Verified,Premium
+C01035,21,Mumbai,Karnataka,60,Rejected,Regular
+C01036,57,Mumbai,Maharashtra,98,Verified,Regular
+C01037,65,Mumbai,Maharashtra,67,Pending,New
+C01038,18,Delhi,Telangana,96,Verified,Premium
+C01039,41,Pune,Tamil Nadu,4,Verified,New
+C01040,61,Lucknow,Karnataka,91,Verified,Regular
+C01041,55,Jaipur,Telangana,61,Verified,New
+C01042,63,Pune,Telangana,120,Verified,New
+C01043,40,Mumbai,Telangana,57,Verified,Regular
+C01044,37,Jaipur,Rajasthan,58,Rejected,Premium
+C01045,55,Mumbai,Maharashtra,16,Verified,Regular
+C01046,26,Kolkata,Tamil Nadu,97,Verified,Regular
+C01047,30,Chennai,Delhi,85,Verified,Regular
+C01048,49,Lucknow,Maharashtra,104,Verified,Regular
+C01049,53,Hyderabad,Delhi,12,Verified,Regular
+C01050,24,Kolkata,Telangana,26,Verified,Regular
+C01051,44,Chennai,Tamil Nadu,106,Verified,Regular
+C01052,37,Pune,Delhi,6,Verified,Regular
+C01053,44,Bhopal,Telangana,61,Verified,Regular
+C01054,68,Jaipur,Karnataka,49,Verified,Regular
+C01055,22,Chennai,Uttar Pradesh,113,Verified,Regular
+C01056,70,Chennai,Uttar Pradesh,103,Verified,New
+C01057,41,Jaipur,Maharashtra,108,Verified,Regular
+C01058,58,Hyderabad,West Bengal,35,Verified,Regular
+C01059,40,Delhi,West Bengal,71,Verified,Regular
+C01060,34,Chennai,Telangana,85,Verified,Premium
+C01061,58,Mumbai,Tamil Nadu,117,Verified,Regular
+C01062,54,Delhi,Rajasthan,1,Verified,Regular
+C01063,25,Chennai,Telangana,118,Verified,Premium
+C01064,55,Jaipur,Maharashtra,43,Verified,Regular
+C01065,57,Jaipur,Telangana,16,Verified,Regular
+C01066,38,Bengaluru,Karnataka,74,Verified,Regular
+C01067,67,Chennai,Telangana,94,Verified,Premium
+C01068,51,Delhi,Karnataka,16,Verified,Regular
+C01069,35,Jaipur,Delhi,5,Verified,Regular
+C01070,18,Bengaluru,Madhya Pradesh,108,Verified,Regular
+C01071,53,Jaipur,Delhi,113,Pending,Regular
+C01072,29,Lucknow,Rajasthan,19,Verified,Premium
+C01073,58,Kolkata,Rajasthan,109,Verified,Regular
+C01074,45,Hyderabad,West Bengal,110,Verified,Regular
+C01075,42,Bhopal,Madhya Pradesh,120,Verified,Premium
+C01076,26,Kolkata,Maharashtra,26,Verified,Regular
+C01077,55,Kolkata,Telangana,70,Verified,New
+C01078,26,Lucknow,Delhi,120,Verified,Regular
+C01079,40,Lucknow,Maharashtra,109,Verified,Regular
+C01080,62,Mumbai,West Bengal,73,Verified,New
+C01081,66,Lucknow,Uttar Pradesh,24,Verified,Regular
+C01082,70,Jaipur,Telangana,11,Verified,Regular
+C01083,68,Bengaluru,Karnataka,32,Verified,Regular
+C01084,47,Hyderabad,Madhya Pradesh,8,Verified,New
+C01085,28,Jaipur,West Bengal,24,Verified,Regular
+C01086,62,Bengaluru,Rajasthan,9,Verified,Regular
+C01087,60,Chennai,Tamil Nadu,92,Verified,New
+C01088,70,Kolkata,Tamil Nadu,71,Verified,Regular
+C01089,52,Kolkata,Telangana,63,Verified,Regular
+C01090,25,Bhopal,Rajasthan,98,Verified,Regular
+C01091,44,Delhi,Karnataka,50,Verified,Regular
+C01092,41,Bengaluru,Madhya Pradesh,49,Verified,New
+C01093,62,Bhopal,Delhi,25,Verified,Premium
+C01094,38,Pune,Tamil Nadu,54,Verified,Regular
+C01095,35,Bengaluru,Telangana,21,Pending,New
+C01096,22,Bengaluru,West Bengal,71,Verified,Regular
+C01097,62,Hyderabad,West Bengal,120,Verified,Regular
+C01098,58,Pune,Madhya Pradesh,64,Verified,Regular
+C01099,20,Bengaluru,Rajasthan,36,Verified,Regular
+C01100,40,Kolkata,Karnataka,83,Verified,Regular
+C01101,43,Chennai,Karnataka,99,Verified,Regular
+C01102,42,Kolkata,Uttar Pradesh,57,Verified,New
+C01103,66,Delhi,Tamil Nadu,31,Verified,Regular
+C01104,25,Kolkata,Maharashtra,86,Verified,Premium
+C01105,34,Bhopal,Uttar Pradesh,23,Verified,Regular
+C01106,27,Delhi,West Bengal,120,Pending,Regular
+C01107,30,Hyderabad,Maharashtra,39,Pending,Regular
+C01108,66,Kolkata,Rajasthan,43,Verified,Regular
+C01109,67,Kolkata,West Bengal,88,Verified,Regular
+C01110,20,Kolkata,West Bengal,2,Verified,New
+C01111,51,Pune,Uttar Pradesh,25,Verified,New
+C01112,30,Kolkata,Tamil Nadu,16,Verified,Regular
+C01113,28,Kolkata,Tamil Nadu,47,Verified,Regular
+C01114,33,Mumbai,West Bengal,67,Pending,New
+C01115,28,Jaipur,Delhi,22,Verified,New
+C01116,43,Chennai,Delhi,42,Verified,Regular
+C01117,70,Mumbai,Uttar Pradesh,93,Verified,Regular
+C01118,49,Chennai,Karnataka,113,Verified,Regular
+C01119,56,Chennai,Maharashtra,2,Verified,New
+C01120,44,Mumbai,Karnataka,76,Verified,Regular
+C01121,18,Bhopal,Karnataka,4,Verified,Premium
+C01122,22,Bengaluru,Maharashtra,63,Verified,Regular
+C01123,32,Hyderabad,Uttar Pradesh,106,Verified,New
+C01124,30,Chennai,Tamil Nadu,96,Verified,Regular
+C01125,62,Lucknow,Delhi,28,Verified,Regular
+C01126,62,Jaipur,Karnataka,32,Verified,New
+C01127,63,Jaipur,Delhi,95,Verified,Regular
+C01128,51,Bengaluru,Uttar Pradesh,99,Verified,Premium
+C01129,47,Lucknow,Telangana,34,Verified,Regular
+C01130,52,Lucknow,Telangana,1,Verified,Premium
+C01131,39,Chennai,Maharashtra,54,Verified,Regular
+C01132,53,Pune,Tamil Nadu,75,Verified,Regular
+C01133,60,Mumbai,Madhya Pradesh,54,Verified,New
+C01134,58,Jaipur,Tamil Nadu,113,Verified,Regular
+C01135,50,Bhopal,West Bengal,98,Verified,New
+C01136,21,Chennai,Delhi,95,Verified,Regular
+C01137,56,Pune,Delhi,3,Pending,Regular
+C01138,37,Chennai,Rajasthan,103,Verified,Regular
+C01139,57,Mumbai,Maharashtra,91,Verified,Regular
+C01140,46,Kolkata,Tamil Nadu,48,Verified,New
+C01141,64,Jaipur,Telangana,71,Verified,Regular
+C01142,35,Bhopal,Maharashtra,99,Verified,Premium
+C01143,67,Bhopal,Maharashtra,109,Verified,New
+C01144,62,Chennai,Madhya Pradesh,67,Verified,Regular
+C01145,35,Bhopal,Maharashtra,5,Verified,Regular
+C01146,43,Pune,Uttar Pradesh,75,Verified,Regular
+C01147,46,Kolkata,Maharashtra,82,Verified,Regular
+C01148,58,Kolkata,Rajasthan,8,Verified,Regular
+C01149,54,Bhopal,Maharashtra,99,Pending,Regular
+C01150,63,Jaipur,Uttar Pradesh,25,Verified,Regular
+C01151,37,Delhi,Maharashtra,107,Verified,Regular
+C01152,44,Mumbai,Madhya Pradesh,67,Verified,Premium
+C01153,40,Chennai,West Bengal,39,Verified,Premium
+C01154,66,Pune,Telangana,8,Verified,New
+C01155,34,Kolkata,Maharashtra,3,Verified,Regular
+C01156,49,Chennai,West Bengal,89,Verified,Regular
+C01157,24,Pune,Maharashtra,46,Verified,New
+C01158,63,Bhopal,West Bengal,101,Verified,Regular
+C01159,38,Hyderabad,Rajasthan,28,Verified,Regular
+C01160,36,Chennai,Karnataka,111,Pending,Regular
+C01161,48,Pune,Karnataka,113,Verified,Regular
+C01162,44,Chennai,Karnataka,13,Verified,Regular
+C01163,62,Bhopal,Karnataka,78,Verified,Premium
+C01164,46,Bhopal,Delhi,113,Verified,Premium
+C01165,45,Pune,Karnataka,39,Verified,New
+C01166,23,Chennai,West Bengal,9,Verified,Regular
+C01167,19,Pune,Telangana,106,Verified,Regular
+C01168,39,Delhi,Rajasthan,57,Verified,Regular
+C01169,70,Chennai,Uttar Pradesh,4,Verified,Regular
+C01170,66,Bengaluru,Rajasthan,101,Verified,Premium
+C01171,51,Delhi,Maharashtra,82,Rejected,New
+C01172,51,Mumbai,Telangana,9,Verified,Regular
+C01173,38,Pune,Madhya Pradesh,32,Verified,Premium
+C01174,27,Mumbai,Karnataka,3,Verified,New
+C01175,18,Kolkata,Tamil Nadu,115,Verified,New
+C01176,35,Chennai,Tamil Nadu,3,Rejected,Regular
+C01177,34,Hyderabad,Rajasthan,96,Verified,Regular
+C01178,28,Jaipur,Maharashtra,62,Verified,Regular
+C01179,31,Pune,Rajasthan,70,Verified,Regular
+C01180,19,Jaipur,Madhya Pradesh,98,Verified,Regular
+C01181,50,Jaipur,Telangana,108,Verified,New
+C01182,67,Mumbai,Uttar Pradesh,16,Verified,Regular
+C01183,54,Bengaluru,Delhi,3,Verified,Regular
+C01184,41,Pune,Madhya Pradesh,15,Verified,Premium
+C01185,40,Bhopal,Delhi,82,Verified,Regular
+C01186,34,Delhi,Uttar Pradesh,69,Verified,New
+C01187,25,Delhi,Telangana,11,Verified,Regular
+C01188,49,Bhopal,Madhya Pradesh,29,Verified,Regular
+C01189,48,Bhopal,Delhi,65,Verified,New
+C01190,18,Delhi,Tamil Nadu,88,Verified,Regular
+C01191,40,Chennai,Madhya Pradesh,42,Verified,Regular
+C01192,32,Kolkata,Maharashtra,114,Verified,Regular
+C01193,27,Delhi,Karnataka,120,Verified,New
+C01194,55,Hyderabad,Maharashtra,92,Verified,New
+C01195,45,Hyderabad,Telangana,55,Verified,Regular
+C01196,51,Kolkata,Telangana,106,Verified,Regular
+C01197,55,Hyderabad,West Bengal,88,Verified,New
+C01198,70,Chennai,Karnataka,63,Verified,Regular
+C01199,60,Bengaluru,Delhi,54,Verified,New
+C01200,50,Jaipur,Delhi,100,Rejected,New
+C01201,64,Delhi,Madhya Pradesh,67,Verified,Regular
+C01202,43,Bengaluru,Madhya Pradesh,22,Verified,Regular
+C01203,70,Bengaluru,Karnataka,120,Verified,Regular
+C01204,58,Bhopal,Delhi,9,Verified,Regular
+C01205,52,Bhopal,Maharashtra,84,Verified,Regular
+C01206,65,Pune,Madhya Pradesh,79,Verified,Regular
+C01207,45,Delhi,Rajasthan,71,Verified,New
+C01208,56,Jaipur,Rajasthan,7,Verified,New
+C01209,33,Chennai,Karnataka,60,Verified,New
+C01210,69,Lucknow,West Bengal,108,Verified,Regular
+C01211,51,Hyderabad,Maharashtra,29,Verified,Regular
+C01212,59,Bhopal,West Bengal,83,Verified,New
+C01213,42,Lucknow,Maharashtra,104,Verified,Regular
+C01214,63,Bengaluru,Telangana,115,Verified,Regular
+C01215,21,Jaipur,Rajasthan,62,Verified,New
+C01216,24,Bengaluru,West Bengal,38,Verified,New
+C01217,44,Hyderabad,Tamil Nadu,84,Verified,New
+C01218,56,Bengaluru,Delhi,59,Verified,New
+C01219,60,Kolkata,Maharashtra,76,Verified,Regular
+C01220,41,Bengaluru,Madhya Pradesh,90,Verified,New
+C01221,52,Kolkata,Karnataka,86,Verified,Regular
+C01222,47,Pune,Telangana,30,Verified,Regular
+C01223,68,Jaipur,West Bengal,91,Verified,Regular
+C01224,52,Bhopal,Karnataka,66,Verified,Regular
+C01225,40,Mumbai,Telangana,112,Verified,Regular
+C01226,69,Bhopal,Rajasthan,80,Verified,Premium
+C01227,23,Delhi,Maharashtra,108,Verified,Premium
+C01228,70,Pune,West Bengal,118,Verified,Regular
+C01229,26,Hyderabad,Maharashtra,120,Verified,New
+C01230,33,Kolkata,Tamil Nadu,90,Verified,Regular
+C01231,61,Jaipur,Tamil Nadu,72,Verified,Regular
+C01232,56,Lucknow,West Bengal,15,Verified,Regular
+C01233,69,Chennai,Delhi,47,Verified,Regular
+C01234,57,Bhopal,Delhi,58,Verified,Regular
+C01235,51,Hyderabad,Rajasthan,94,Verified,Regular
+C01236,36,Bengaluru,West Bengal,71,Verified,Regular
+C01237,18,Hyderabad,Uttar Pradesh,53,Verified,Regular
+C01238,24,Pune,Karnataka,18,Verified,Regular
+C01239,33,Kolkata,Madhya Pradesh,86,Verified,Regular
+C01240,20,Lucknow,Karnataka,52,Verified,Regular
+C01241,44,Bengaluru,West Bengal,5,Verified,New
+C01242,59,Hyderabad,Delhi,35,Verified,Regular
+C01243,69,Bhopal,Madhya Pradesh,106,Verified,New
+C01244,43,Chennai,Telangana,15,Verified,Regular
+C01245,64,Bengaluru,Uttar Pradesh,49,Verified,Regular
+C01246,70,Bhopal,Telangana,62,Verified,Regular
+C01247,63,Chennai,Rajasthan,11,Pending,Regular
+C01248,42,Bhopal,Tamil Nadu,20,Pending,Premium
+C01249,35,Bhopal,Maharashtra,113,Verified,Regular
+C01250,69,Bhopal,Delhi,71,Verified,Regular
+C01251,30,Pune,West Bengal,26,Verified,Regular
+C01252,39,Jaipur,Delhi,21,Verified,Regular
+C01253,21,Bhopal,Karnataka,52,Verified,Regular
+C01254,60,Bengaluru,Maharashtra,87,Verified,Regular
+C01255,52,Mumbai,Karnataka,88,Pending,New
+C01256,22,Hyderabad,Delhi,24,Pending,Regular
+C01257,29,Kolkata,West Bengal,88,Verified,Regular
+C01258,47,Pune,West Bengal,108,Verified,New
+C01259,46,Mumbai,Rajasthan,28,Verified,Regular
+C01260,60,Pune,Madhya Pradesh,4,Verified,New
+C01261,32,Delhi,Delhi,116,Verified,Regular
+C01262,67,Pune,Tamil Nadu,63,Verified,New
+C01263,41,Pune,Karnataka,94,Verified,Regular
+C01264,61,Kolkata,Madhya Pradesh,39,Verified,Regular
+C01265,30,Chennai,Maharashtra,36,Verified,Regular
+C01266,19,Chennai,Maharashtra,28,Verified,Regular
+C01267,20,Kolkata,West Bengal,27,Verified,Regular
+C01268,37,Jaipur,Maharashtra,57,Verified,Premium
+C01269,68,Lucknow,Karnataka,13,Verified,Regular
+C01270,20,Hyderabad,Rajasthan,102,Verified,New
+C01271,37,Chennai,Maharashtra,62,Verified,New
+C01272,23,Hyderabad,Rajasthan,110,Verified,Premium
+C01273,67,Pune,Maharashtra,61,Verified,Regular
+C01274,53,Delhi,Uttar Pradesh,37,Verified,Regular
+C01275,58,Chennai,Maharashtra,62,Verified,Regular
+C01276,55,Delhi,Maharashtra,19,Verified,New
+C01277,52,Pune,Maharashtra,99,Verified,Regular
+C01278,59,Lucknow,Rajasthan,87,Verified,Regular
+C01279,18,Bhopal,Maharashtra,18,Verified,Premium
+C01280,63,Chennai,Telangana,70,Verified,Regular
+C01281,57,Mumbai,Maharashtra,65,Verified,Regular
+C01282,57,Bengaluru,Telangana,25,Verified,New
+C01283,38,Delhi,Maharashtra,15,Verified,Premium
+C01284,60,Jaipur,Delhi,92,Verified,Regular
+C01285,38,Bhopal,Tamil Nadu,32,Verified,Regular
+C01286,20,Pune,Madhya Pradesh,63,Verified,Regular
+C01287,66,Delhi,Maharashtra,30,Verified,Regular
+C01288,30,Mumbai,Maharashtra,79,Pending,Regular
+C01289,23,Bhopal,Karnataka,6,Verified,Regular
+C01290,50,Hyderabad,Uttar Pradesh,44,Verified,Regular
+C01291,30,Delhi,Tamil Nadu,66,Verified,Premium
+C01292,63,Delhi,West Bengal,53,Pending,Premium
+C01293,41,Bengaluru,Maharashtra,74,Verified,Regular
+C01294,18,Kolkata,Rajasthan,22,Rejected,Regular
+C01295,68,Lucknow,Maharashtra,54,Verified,Regular
+C01296,45,Bengaluru,Rajasthan,91,Verified,Regular
+C01297,31,Kolkata,Delhi,41,Verified,Regular
+C01298,53,Mumbai,Uttar Pradesh,19,Verified,Regular
+C01299,46,Mumbai,Karnataka,102,Verified,New
+C01300,19,Mumbai,Delhi,94,Pending,Regular
+C01301,58,Bhopal,Telangana,82,Verified,New
+C01302,39,Pune,Maharashtra,96,Verified,Regular
+C01303,55,Lucknow,Delhi,94,Verified,New
+C01304,65,Mumbai,Maharashtra,90,Verified,Regular
+C01305,50,Mumbai,Telangana,62,Verified,Regular
+C01306,53,Lucknow,Telangana,3,Verified,Regular
+C01307,31,Delhi,Uttar Pradesh,72,Verified,New
+C01308,30,Delhi,Delhi,33,Verified,Regular
+C01309,39,Pune,Telangana,93,Verified,Premium
+C01310,63,Kolkata,Delhi,57,Verified,Premium
+C01311,45,Bengaluru,Tamil Nadu,109,Verified,Regular
+C01312,36,Chennai,Telangana,72,Verified,Premium
+C01313,59,Kolkata,Maharashtra,67,Pending,Regular
+C01314,63,Chennai,Maharashtra,111,Verified,Premium
+C01315,65,Hyderabad,Uttar Pradesh,58,Verified,Premium
+C01316,33,Mumbai,Maharashtra,46,Verified,Regular
+C01317,55,Chennai,Rajasthan,45,Verified,Premium
+C01318,49,Lucknow,Madhya Pradesh,106,Verified,Regular
+C01319,41,Kolkata,Tamil Nadu,91,Verified,Regular
+C01320,39,Lucknow,Telangana,20,Verified,Premium
+C01321,24,Delhi,Rajasthan,60,Verified,Regular
+C01322,32,Mumbai,Madhya Pradesh,45,Verified,Regular
+C01323,47,Pune,Delhi,78,Verified,Regular
+C01324,64,Delhi,Madhya Pradesh,7,Verified,Regular
+C01325,63,Pune,Madhya Pradesh,86,Verified,Premium
+C01326,27,Bhopal,Delhi,90,Verified,Premium
+C01327,54,Hyderabad,Maharashtra,28,Verified,Regular
+C01328,22,Pune,Rajasthan,19,Verified,Premium
+C01329,53,Kolkata,Maharashtra,76,Verified,New
+C01330,36,Delhi,West Bengal,31,Verified,Premium
+C01331,41,Lucknow,Maharashtra,113,Verified,New
+C01332,56,Bengaluru,West Bengal,94,Pending,Regular
+C01333,40,Lucknow,Karnataka,115,Verified,New
+C01334,60,Kolkata,Maharashtra,65,Verified,Regular
+C01335,46,Delhi,Maharashtra,113,Verified,Regular
+C01336,70,Jaipur,Delhi,2,Verified,New
+C01337,51,Delhi,Maharashtra,35,Verified,Regular
+C01338,33,Pune,Maharashtra,1,Verified,Regular
+C01339,59,Bhopal,Uttar Pradesh,82,Verified,New
+C01340,39,Bhopal,West Bengal,62,Verified,Regular
+C01341,46,Lucknow,Karnataka,35,Verified,New
+C01342,25,Chennai,Madhya Pradesh,37,Verified,New
+C01343,24,Pune,West Bengal,78,Verified,New
+C01344,48,Hyderabad,West Bengal,22,Verified,Regular
+C01345,27,Bhopal,Delhi,62,Verified,Regular
+C01346,70,Chennai,Rajasthan,74,Verified,Regular
+C01347,63,Jaipur,Maharashtra,29,Pending,Regular
+C01348,55,Hyderabad,Madhya Pradesh,28,Verified,Regular
+C01349,56,Jaipur,Tamil Nadu,43,Verified,Regular
+C01350,49,Bengaluru,West Bengal,72,Verified,Premium
+C01351,21,Jaipur,Telangana,31,Verified,Regular
+C01352,38,Mumbai,Maharashtra,46,Pending,New
+C01353,44,Delhi,Delhi,66,Verified,New
+C01354,66,Hyderabad,Uttar Pradesh,23,Verified,Regular
+C01355,29,Chennai,Rajasthan,69,Verified,Regular
+C01356,44,Jaipur,Telangana,17,Verified,New
+C01357,36,Hyderabad,West Bengal,18,Verified,Premium
+C01358,25,Mumbai,Maharashtra,29,Pending,Premium
+C01359,23,Hyderabad,Maharashtra,35,Verified,Regular
+C01360,37,Chennai,Maharashtra,4,Verified,Regular
+C01361,22,Pune,West Bengal,116,Verified,Regular
+C01362,21,Kolkata,Madhya Pradesh,37,Verified,Regular
+C01363,36,Bengaluru,Rajasthan,97,Verified,Premium
+C01364,28,Kolkata,Karnataka,109,Verified,Regular
+C01365,47,Kolkata,Uttar Pradesh,97,Verified,New
+C01366,18,Jaipur,Tamil Nadu,100,Verified,Regular
+C01367,33,Pune,Uttar Pradesh,13,Verified,New
+C01368,42,Lucknow,Delhi,45,Verified,Regular
+C01369,69,Bengaluru,Maharashtra,90,Verified,Regular
+C01370,51,Jaipur,Maharashtra,70,Verified,Regular
+C01371,64,Mumbai,Madhya Pradesh,1,Verified,Regular
+C01372,36,Delhi,Maharashtra,69,Verified,Premium
+C01373,41,Lucknow,Madhya Pradesh,97,Pending,New
+C01374,40,Chennai,Rajasthan,100,Verified,Regular
+C01375,65,Kolkata,Delhi,47,Verified,New
+C01376,68,Kolkata,Uttar Pradesh,29,Verified,Regular
+C01377,69,Kolkata,Delhi,38,Verified,Premium
+C01378,57,Bengaluru,Delhi,36,Verified,Regular
+C01379,44,Delhi,Maharashtra,42,Verified,New
+C01380,46,Mumbai,Karnataka,37,Verified,Regular
+C01381,69,Lucknow,Karnataka,55,Verified,Regular
+C01382,33,Bengaluru,Delhi,5,Verified,Premium
+C01383,36,Pune,West Bengal,34,Verified,Regular
+C01384,65,Chennai,Maharashtra,38,Verified,New
+C01385,38,Delhi,Karnataka,19,Verified,Regular
+C01386,30,Chennai,Maharashtra,106,Verified,New
+C01387,47,Mumbai,Tamil Nadu,82,Verified,New
+C01388,35,Delhi,West Bengal,110,Verified,Regular
+C01389,65,Delhi,Karnataka,68,Pending,Regular
+C01390,66,Lucknow,West Bengal,14,Verified,New
+C01391,34,Pune,Rajasthan,109,Verified,Regular
+C01392,46,Bhopal,Telangana,55,Verified,Regular
+C01393,70,Chennai,Karnataka,83,Verified,Regular
+C01394,57,Bengaluru,Maharashtra,46,Verified,Regular
+C01395,29,Kolkata,Maharashtra,60,Verified,Regular
+C01396,49,Bhopal,Maharashtra,59,Verified,New
+C01397,50,Pune,Maharashtra,35,Verified,Regular
+C01398,52,Mumbai,Delhi,67,Verified,Regular
+C01399,19,Hyderabad,Maharashtra,89,Verified,Regular
+C01400,33,Bhopal,Madhya Pradesh,3,Verified,New
+C01401,63,Pune,Maharashtra,16,Verified,New
+C01402,30,Bhopal,Rajasthan,102,Verified,Premium
+C01403,33,Pune,Telangana,69,Verified,Regular
+C01404,35,Mumbai,Madhya Pradesh,117,Verified,Regular
+C01405,27,Lucknow,Uttar Pradesh,73,Verified,Premium
+C01406,26,Jaipur,Madhya Pradesh,79,Verified,Regular
+C01407,36,Jaipur,Rajasthan,108,Pending,Regular
+C01408,64,Bhopal,West Bengal,80,Verified,Regular
+C01409,18,Delhi,Maharashtra,40,Verified,Regular
+C01410,33,Bhopal,Madhya Pradesh,64,Verified,Regular
+C01411,21,Bengaluru,Uttar Pradesh,29,Verified,Regular
+C01412,47,Bhopal,Tamil Nadu,41,Verified,Regular
+C01413,31,Delhi,Maharashtra,82,Verified,Regular
+C01414,59,Pune,Maharashtra,18,Pending,Regular
+C01415,49,Jaipur,Karnataka,81,Verified,Regular
+C01416,59,Mumbai,Maharashtra,71,Verified,Regular
+C01417,51,Mumbai,Karnataka,38,Verified,Regular
+C01418,41,Lucknow,Delhi,6,Verified,Regular
+C01419,63,Mumbai,Madhya Pradesh,85,Verified,Premium
+C01420,43,Kolkata,Maharashtra,99,Verified,Regular
+C01421,68,Bhopal,West Bengal,88,Verified,Regular
+C01422,70,Kolkata,Telangana,51,Verified,Regular
+C01423,49,Chennai,Delhi,79,Verified,New
+C01424,53,Chennai,Rajasthan,50,Verified,Regular
+C01425,31,Kolkata,Madhya Pradesh,43,Verified,Regular
+C01426,61,Pune,Rajasthan,40,Verified,Regular
+C01427,53,Pune,Madhya Pradesh,26,Verified,Regular
+C01428,65,Delhi,Maharashtra,117,Verified,Premium
+C01429,32,Kolkata,West Bengal,80,Verified,Regular
+C01430,59,Jaipur,Delhi,21,Verified,Regular
+C01431,42,Jaipur,Uttar Pradesh,104,Verified,Regular
+C01432,27,Mumbai,Rajasthan,19,Verified,Regular
+C01433,27,Jaipur,Karnataka,72,Verified,New
+C01434,47,Jaipur,Telangana,20,Pending,Premium
+C01435,34,Delhi,West Bengal,44,Verified,Regular
+C01436,23,Lucknow,Maharashtra,80,Verified,Premium
+C01437,40,Pune,Uttar Pradesh,120,Verified,Regular
+C01438,52,Chennai,Karnataka,120,Verified,New
+C01439,34,Jaipur,Maharashtra,108,Verified,Regular
+C01440,68,Pune,Telangana,29,Verified,Premium
+C01441,59,Pune,Uttar Pradesh,12,Verified,New
+C01442,45,Hyderabad,Karnataka,109,Pending,New
+C01443,67,Bhopal,Maharashtra,111,Verified,New
+C01444,40,Bhopal,Uttar Pradesh,34,Verified,Regular
+C01445,25,Delhi,Maharashtra,3,Verified,Regular
+C01446,19,Jaipur,Rajasthan,78,Verified,Regular
+C01447,67,Mumbai,Karnataka,10,Verified,New
+C01448,68,Hyderabad,West Bengal,5,Verified,Regular
+C01449,57,Bhopal,Delhi,113,Verified,Regular
+C01450,23,Delhi,Delhi,60,Verified,New
+C01451,33,Hyderabad,Rajasthan,14,Verified,Regular
+C01452,20,Bengaluru,Uttar Pradesh,79,Verified,Regular
+C01453,20,Jaipur,Madhya Pradesh,45,Verified,Regular
+C01454,31,Chennai,West Bengal,65,Verified,Premium
+C01455,48,Pune,Tamil Nadu,108,Verified,Regular
+C01456,21,Bhopal,Delhi,29,Verified,Regular
+C01457,70,Pune,Karnataka,78,Verified,Regular
+C01458,42,Jaipur,West Bengal,100,Verified,Regular
+C01459,31,Mumbai,Telangana,51,Verified,New
+C01460,45,Bengaluru,Tamil Nadu,117,Verified,Regular
+C01461,59,Bhopal,Delhi,54,Verified,Regular
+C01462,34,Lucknow,Tamil Nadu,56,Verified,Regular
+C01463,20,Kolkata,Karnataka,107,Verified,Regular
+C01464,20,Hyderabad,Delhi,77,Verified,Regular
+C01465,63,Delhi,Delhi,105,Verified,Regular
+C01466,23,Lucknow,Maharashtra,95,Verified,New
+C01467,51,Jaipur,Telangana,86,Verified,Regular
+C01468,38,Bengaluru,Maharashtra,29,Verified,Regular
+C01469,59,Pune,Maharashtra,48,Pending,Premium
+C01470,21,Kolkata,Delhi,104,Verified,Regular
+C01471,65,Chennai,Maharashtra,74,Verified,Premium
+C01472,55,Bhopal,Delhi,34,Verified,Regular
+C01473,41,Delhi,Tamil Nadu,40,Rejected,Regular
+C01474,28,Bengaluru,Madhya Pradesh,94,Verified,New
+C01475,69,Mumbai,Karnataka,22,Verified,Regular
+C01476,34,Kolkata,Karnataka,14,Verified,New
+C01477,43,Kolkata,Karnataka,92,Verified,New
+C01478,38,Bhopal,Telangana,35,Verified,Premium
+C01479,30,Pune,Rajasthan,92,Verified,Regular
+C01480,40,Delhi,Telangana,65,Verified,Regular
+C01481,26,Chennai,West Bengal,120,Verified,Regular
+C01482,18,Mumbai,Uttar Pradesh,63,Verified,Regular
+C01483,33,Kolkata,Madhya Pradesh,105,Verified,Regular
+C01484,23,Kolkata,Maharashtra,103,Verified,Regular
+C01485,39,Lucknow,Rajasthan,26,Pending,Regular
+C01486,63,Hyderabad,Madhya Pradesh,120,Verified,Regular
+C01487,26,Hyderabad,Rajasthan,90,Verified,Regular
+C01488,18,Mumbai,Karnataka,13,Verified,Premium
+C01489,23,Chennai,Delhi,1,Verified,New
+C01490,44,Chennai,Delhi,33,Rejected,Regular
+C01491,32,Jaipur,Uttar Pradesh,2,Verified,Premium
+C01492,43,Jaipur,Maharashtra,43,Verified,New
+C01493,19,Delhi,Karnataka,120,Verified,New
+C01494,35,Bengaluru,Telangana,58,Verified,Regular
+C01495,39,Pune,Karnataka,3,Verified,Regular
+C01496,40,Hyderabad,Uttar Pradesh,60,Verified,Premium
+C01497,47,Mumbai,West Bengal,27,Verified,Regular
+C01498,59,Lucknow,Uttar Pradesh,103,Verified,Regular
+C01499,42,Jaipur,Telangana,11,Verified,Premium
+C01500,62,Pune,Tamil Nadu,93,Verified,Regular
+C01501,46,Hyderabad,Delhi,54,Pending,Premium
+C01502,31,Lucknow,Madhya Pradesh,3,Verified,Regular
+C01503,30,Mumbai,Maharashtra,81,Verified,Regular
+C01504,35,Chennai,Maharashtra,55,Verified,New
+C01505,49,Lucknow,Tamil Nadu,93,Verified,New
+C01506,30,Bhopal,Karnataka,75,Verified,Regular
+C01507,66,Bengaluru,Madhya Pradesh,95,Pending,New
+C01508,43,Kolkata,Tamil Nadu,56,Verified,Regular
+C01509,63,Delhi,West Bengal,1,Verified,Regular
+C01510,54,Delhi,Maharashtra,16,Verified,New
+C01511,35,Hyderabad,Karnataka,56,Verified,Regular
+C01512,30,Lucknow,Uttar Pradesh,48,Verified,Regular
+C01513,57,Kolkata,Maharashtra,96,Verified,Premium
+C01514,35,Chennai,Delhi,50,Verified,Regular
+C01515,31,Bengaluru,Uttar Pradesh,104,Verified,Premium
+C01516,67,Delhi,Telangana,23,Verified,Regular
+C01517,43,Bengaluru,Karnataka,47,Verified,Regular
+C01518,20,Delhi,Maharashtra,91,Verified,Regular
+C01519,44,Delhi,Delhi,15,Verified,Regular
+C01520,42,Kolkata,Maharashtra,39,Verified,Regular
+C01521,63,Delhi,Maharashtra,91,Pending,Regular
+C01522,55,Mumbai,Maharashtra,71,Verified,Premium
+C01523,28,Pune,Delhi,94,Verified,Premium
+C01524,25,Bengaluru,West Bengal,62,Verified,Regular
+C01525,49,Chennai,Karnataka,104,Verified,Regular
+C01526,20,Delhi,Maharashtra,106,Rejected,Regular
+C01527,34,Bengaluru,Maharashtra,117,Verified,Regular
+C01528,25,Chennai,Tamil Nadu,15,Verified,Regular
+C01529,19,Kolkata,Uttar Pradesh,71,Verified,New
+C01530,66,Chennai,Telangana,14,Verified,New
+C01531,22,Pune,Maharashtra,28,Verified,Regular
+C01532,18,Pune,Karnataka,37,Rejected,Premium
+C01533,67,Bengaluru,Tamil Nadu,78,Verified,Regular
+C01534,27,Bengaluru,Delhi,52,Verified,Premium
+C01535,61,Chennai,Madhya Pradesh,104,Verified,Regular
+C01536,19,Mumbai,Rajasthan,36,Verified,Regular
+C01537,26,Kolkata,Telangana,75,Verified,Premium
+C01538,23,Kolkata,Madhya Pradesh,92,Verified,Regular
+C01539,55,Hyderabad,Telangana,118,Verified,Regular
+C01540,50,Hyderabad,Delhi,30,Verified,New
+C01541,43,Hyderabad,Madhya Pradesh,89,Verified,New
+C01542,30,Kolkata,Madhya Pradesh,11,Verified,New
+C01543,22,Jaipur,Telangana,66,Pending,Regular
+C01544,48,Delhi,Maharashtra,50,Verified,Regular
+C01545,30,Chennai,Delhi,116,Verified,Regular
+C01546,49,Mumbai,West Bengal,93,Verified,New
+C01547,54,Chennai,West Bengal,112,Verified,Regular
+C01548,63,Bengaluru,Rajasthan,103,Verified,Regular
+C01549,44,Hyderabad,Maharashtra,50,Verified,Premium
+C01550,18,Chennai,Rajasthan,89,Verified,Regular
+C01551,32,Hyderabad,Maharashtra,4,Verified,New
+C01552,63,Hyderabad,Uttar Pradesh,67,Verified,Regular
+C01553,46,Jaipur,Delhi,6,Verified,Premium
+C01554,50,Lucknow,Tamil Nadu,87,Verified,Regular
+C01555,42,Mumbai,Tamil Nadu,117,Verified,Regular
+C01556,26,Hyderabad,Maharashtra,82,Verified,Premium
+C01557,65,Lucknow,Delhi,101,Verified,Regular
+C01558,58,Pune,Telangana,29,Verified,Premium
+C01559,70,Bengaluru,Madhya Pradesh,120,Verified,New
+C01560,63,Pune,Delhi,67,Verified,Regular
+C01561,33,Delhi,West Bengal,81,Verified,Premium
+C01562,31,Mumbai,West Bengal,93,Verified,Premium
+C01563,31,Kolkata,Tamil Nadu,77,Verified,Regular
+C01564,66,Pune,Maharashtra,39,Pending,Regular
+C01565,47,Jaipur,Maharashtra,74,Verified,New
+C01566,42,Hyderabad,Karnataka,79,Verified,Regular
+C01567,69,Lucknow,Delhi,103,Verified,Regular
+C01568,49,Chennai,Maharashtra,58,Verified,Regular
+C01569,66,Jaipur,Delhi,61,Verified,Regular
+C01570,70,Delhi,Delhi,61,Verified,Regular
+C01571,22,Mumbai,Uttar Pradesh,14,Verified,Regular
+C01572,37,Jaipur,West Bengal,11,Verified,Regular
+C01573,56,Lucknow,Maharashtra,3,Verified,Regular
+C01574,61,Bhopal,West Bengal,80,Verified,Regular
+C01575,25,Hyderabad,Delhi,51,Verified,Regular
+C01576,34,Mumbai,Tamil Nadu,104,Verified,New
+C01577,47,Bhopal,Maharashtra,85,Verified,Regular
+C01578,60,Kolkata,Maharashtra,17,Verified,Regular
+C01579,23,Bengaluru,Delhi,13,Pending,New
+C01580,49,Jaipur,Tamil Nadu,44,Pending,Regular
+C01581,33,Bhopal,Tamil Nadu,111,Verified,Regular
+C01582,29,Bengaluru,Telangana,6,Verified,Regular
+C01583,45,Jaipur,West Bengal,23,Verified,New
+C01584,39,Jaipur,Rajasthan,4,Verified,Regular
+C01585,51,Pune,Rajasthan,50,Verified,New
+C01586,34,Kolkata,Maharashtra,119,Verified,New
+C01587,61,Bengaluru,Maharashtra,83,Verified,Regular
+C01588,22,Bhopal,Tamil Nadu,60,Pending,Regular
+C01589,63,Bhopal,Karnataka,18,Verified,Regular
+C01590,19,Bhopal,Tamil Nadu,43,Verified,Regular
+C01591,57,Jaipur,Maharashtra,63,Verified,Regular
+C01592,36,Mumbai,Madhya Pradesh,33,Verified,Regular
+C01593,38,Hyderabad,Telangana,85,Verified,New
+C01594,19,Chennai,Rajasthan,118,Verified,Regular
+C01595,55,Bhopal,Madhya Pradesh,25,Rejected,Regular
+C01596,26,Pune,Tamil Nadu,31,Verified,Regular
+C01597,52,Pune,Uttar Pradesh,16,Verified,Regular
+C01598,56,Delhi,Tamil Nadu,88,Verified,Regular
+C01599,62,Jaipur,Delhi,56,Verified,Regular
+C01600,55,Hyderabad,Maharashtra,35,Verified,Premium
+C01601,33,Mumbai,Delhi,27,Verified,Regular
+C01602,57,Bhopal,Madhya Pradesh,9,Verified,Regular
+C01603,61,Delhi,Tamil Nadu,58,Verified,Regular
+C01604,34,Mumbai,Telangana,82,Verified,Regular
+C01605,24,Mumbai,Tamil Nadu,29,Verified,Regular
+C01606,65,Chennai,Karnataka,1,Verified,Regular
+C01607,25,Delhi,Uttar Pradesh,57,Verified,Regular
+C01608,49,Lucknow,Madhya Pradesh,82,Verified,Regular
+C01609,30,Pune,Maharashtra,42,Verified,Regular
+C01610,24,Hyderabad,Rajasthan,31,Verified,Regular
+C01611,59,Mumbai,Telangana,19,Verified,Premium
+C01612,25,Chennai,Maharashtra,90,Verified,Regular
+C01613,53,Delhi,Madhya Pradesh,104,Verified,Regular
+C01614,54,Bhopal,Maharashtra,93,Verified,Regular
+C01615,21,Bengaluru,Karnataka,63,Rejected,Regular
+C01616,27,Chennai,Maharashtra,87,Verified,Regular
+C01617,60,Mumbai,Tamil Nadu,48,Verified,New
+C01618,44,Delhi,Maharashtra,3,Verified,Regular
+C01619,24,Bengaluru,Telangana,45,Verified,Regular
+C01620,70,Mumbai,Maharashtra,85,Verified,Premium
+C01621,32,Jaipur,Delhi,78,Verified,Regular
+C01622,18,Bhopal,Madhya Pradesh,119,Verified,Premium
+C01623,66,Bhopal,Uttar Pradesh,120,Verified,Premium
+C01624,18,Bengaluru,Madhya Pradesh,30,Verified,Regular
+C01625,47,Jaipur,Maharashtra,2,Verified,Premium
+C01626,70,Pune,Maharashtra,33,Verified,Premium
+C01627,48,Mumbai,Rajasthan,106,Verified,Regular
+C01628,48,Mumbai,West Bengal,98,Verified,Regular
+C01629,38,Pune,Tamil Nadu,12,Verified,Regular
+C01630,24,Chennai,Karnataka,20,Verified,Regular
+C01631,48,Mumbai,Tamil Nadu,68,Verified,New
+C01632,65,Bhopal,Maharashtra,80,Verified,Regular
+C01633,22,Jaipur,Delhi,118,Verified,Regular
+C01634,64,Pune,Rajasthan,91,Verified,Regular
+C01635,39,Bhopal,Uttar Pradesh,26,Verified,New
+C01636,46,Bhopal,Delhi,5,Verified,Regular
+C01637,26,Bhopal,Maharashtra,77,Verified,Regular
+C01638,50,Bengaluru,Maharashtra,67,Verified,Regular
+C01639,27,Lucknow,Rajasthan,111,Verified,Regular
+C01640,32,Pune,Telangana,70,Verified,New
+C01641,56,Jaipur,Telangana,61,Verified,Regular
+C01642,20,Lucknow,Maharashtra,37,Verified,Premium
+C01643,41,Delhi,Madhya Pradesh,11,Verified,Regular
+C01644,49,Chennai,Tamil Nadu,106,Verified,Regular
+C01645,24,Delhi,Rajasthan,100,Verified,New
+C01646,33,Bengaluru,Rajasthan,20,Verified,Regular
+C01647,36,Chennai,Delhi,85,Verified,Regular
+C01648,53,Lucknow,Uttar Pradesh,44,Verified,Regular
+C01649,69,Lucknow,Maharashtra,53,Pending,Regular
+C01650,62,Hyderabad,West Bengal,102,Verified,New
+C01651,28,Hyderabad,Karnataka,102,Verified,Regular
+C01652,18,Pune,Uttar Pradesh,23,Rejected,Regular
+C01653,20,Bhopal,Madhya Pradesh,37,Verified,Regular
+C01654,49,Bhopal,Tamil Nadu,99,Verified,Premium
+C01655,26,Bengaluru,Maharashtra,111,Verified,Regular
+C01656,30,Delhi,Uttar Pradesh,10,Verified,Premium
+C01657,62,Jaipur,Uttar Pradesh,101,Verified,Regular
+C01658,64,Hyderabad,Maharashtra,59,Pending,New
+C01659,62,Delhi,Maharashtra,71,Verified,Regular
+C01660,31,Mumbai,Karnataka,10,Verified,Regular
+C01661,50,Chennai,Maharashtra,82,Verified,Regular
+C01662,50,Hyderabad,Madhya Pradesh,82,Verified,Premium
+C01663,27,Pune,Tamil Nadu,80,Verified,Regular
+C01664,47,Bengaluru,Karnataka,95,Verified,Regular
+C01665,45,Jaipur,West Bengal,114,Verified,Regular
+C01666,38,Kolkata,Maharashtra,102,Verified,Regular
+C01667,57,Chennai,Maharashtra,90,Verified,Regular
+C01668,53,Delhi,Karnataka,118,Verified,New
+C01669,46,Pune,Tamil Nadu,81,Verified,New
+C01670,56,Kolkata,Telangana,81,Verified,Regular
+C01671,58,Hyderabad,Delhi,66,Verified,New
+C01672,48,Bengaluru,Telangana,93,Verified,Regular
+C01673,32,Pune,Telangana,9,Verified,New
+C01674,58,Hyderabad,Maharashtra,61,Verified,New
+C01675,56,Chennai,Maharashtra,52,Verified,Premium
+C01676,70,Hyderabad,Uttar Pradesh,110,Verified,Premium
+C01677,25,Hyderabad,Uttar Pradesh,9,Verified,Regular
+C01678,40,Jaipur,Karnataka,78,Verified,Regular
+C01679,66,Chennai,Madhya Pradesh,23,Verified,Regular
+C01680,45,Chennai,Maharashtra,107,Verified,New
+C01681,67,Kolkata,Delhi,103,Verified,Regular
+C01682,18,Hyderabad,Telangana,29,Verified,New
+C01683,19,Delhi,Rajasthan,105,Verified,Regular
+C01684,60,Lucknow,Uttar Pradesh,60,Verified,Premium
+C01685,36,Mumbai,Telangana,117,Verified,Regular
+C01686,45,Pune,Delhi,88,Verified,Premium
+C01687,40,Bengaluru,Delhi,5,Pending,Regular
+C01688,39,Bengaluru,Delhi,25,Verified,Regular
+C01689,67,Mumbai,West Bengal,49,Verified,Regular
+C01690,22,Bhopal,Maharashtra,26,Verified,Regular
+C01691,58,Chennai,Tamil Nadu,16,Verified,Regular
+C01692,65,Hyderabad,West Bengal,118,Verified,Regular
+C01693,52,Jaipur,Uttar Pradesh,105,Verified,Regular
+C01694,38,Mumbai,Rajasthan,53,Verified,Regular
+C01695,26,Pune,Delhi,26,Verified,Regular
+C01696,54,Chennai,Maharashtra,22,Verified,New
+C01697,42,Pune,Uttar Pradesh,110,Verified,Regular
+C01698,25,Delhi,Rajasthan,40,Verified,Regular
+C01699,37,Bhopal,Telangana,2,Verified,Regular
+C01700,68,Bengaluru,Telangana,48,Verified,Regular
+C01701,32,Kolkata,Uttar Pradesh,55,Verified,New
+C01702,27,Jaipur,Maharashtra,75,Verified,Premium
+C01703,54,Hyderabad,Maharashtra,41,Pending,Regular
+C01704,28,Delhi,Delhi,111,Verified,Regular
+C01705,66,Bengaluru,Uttar Pradesh,78,Verified,New
+C01706,63,Lucknow,Maharashtra,119,Verified,Regular
+C01707,70,Bhopal,Maharashtra,45,Verified,Regular
+C01708,66,Bhopal,Telangana,79,Verified,Regular
+C01709,30,Bengaluru,Karnataka,44,Verified,Regular
+C01710,29,Kolkata,Tamil Nadu,84,Verified,Regular
+C01711,36,Delhi,Karnataka,90,Verified,Premium
+C01712,42,Jaipur,Telangana,39,Verified,Regular
+C01713,64,Chennai,Maharashtra,113,Verified,New
+C01714,56,Jaipur,Maharashtra,103,Verified,New
+C01715,52,Kolkata,Madhya Pradesh,108,Verified,New
+C01716,64,Bhopal,Tamil Nadu,27,Verified,Regular
+C01717,52,Chennai,Maharashtra,87,Verified,Premium
+C01718,38,Hyderabad,West Bengal,13,Verified,Premium
+C01719,39,Pune,Delhi,13,Verified,Regular
+C01720,45,Delhi,West Bengal,117,Verified,New
+C01721,22,Delhi,Uttar Pradesh,19,Verified,Premium
+C01722,57,Pune,Telangana,104,Verified,Regular
+C01723,52,Lucknow,Delhi,52,Verified,Regular
+C01724,56,Pune,Telangana,37,Verified,Regular
+C01725,46,Jaipur,Karnataka,9,Verified,New
+C01726,59,Delhi,Maharashtra,82,Verified,Regular
+C01727,68,Chennai,Uttar Pradesh,87,Verified,Premium
+C01728,48,Kolkata,Maharashtra,57,Verified,Regular
+C01729,41,Hyderabad,Delhi,98,Verified,Regular
+C01730,23,Mumbai,Telangana,39,Verified,Regular
+C01731,59,Mumbai,West Bengal,67,Verified,New
+C01732,65,Bhopal,Telangana,35,Verified,Regular
+C01733,55,Kolkata,Maharashtra,70,Verified,Regular
+C01734,63,Bengaluru,West Bengal,17,Verified,Premium
+C01735,63,Bengaluru,Telangana,58,Verified,New
+C01736,60,Mumbai,West Bengal,66,Pending,Regular
+C01737,44,Bhopal,Telangana,67,Verified,Regular
+C01738,23,Delhi,Delhi,54,Verified,Regular
+C01739,18,Jaipur,Telangana,78,Verified,Regular
+C01740,28,Bengaluru,Tamil Nadu,62,Verified,Premium
+C01741,40,Hyderabad,Maharashtra,34,Verified,Regular
+C01742,57,Bengaluru,Uttar Pradesh,26,Verified,Regular
+C01743,42,Lucknow,Maharashtra,78,Verified,New
+C01744,19,Mumbai,Maharashtra,113,Verified,Regular
+C01745,29,Hyderabad,Uttar Pradesh,91,Verified,Regular
+C01746,69,Bengaluru,Uttar Pradesh,77,Verified,Regular
+C01747,70,Bengaluru,Maharashtra,111,Verified,Regular
+C01748,37,Delhi,Delhi,108,Verified,Regular
+C01749,60,Bhopal,Telangana,61,Verified,Regular
+C01750,56,Hyderabad,Maharashtra,14,Verified,Regular
+C01751,67,Chennai,Rajasthan,77,Verified,Regular
+C01752,65,Hyderabad,Tamil Nadu,75,Verified,Regular
+C01753,51,Bhopal,West Bengal,34,Verified,Regular
+C01754,38,Hyderabad,Maharashtra,102,Verified,Regular
+C01755,51,Hyderabad,West Bengal,105,Verified,Regular
+C01756,34,Hyderabad,Madhya Pradesh,40,Verified,Regular
+C01757,36,Hyderabad,Maharashtra,58,Verified,Regular
+C01758,50,Mumbai,Tamil Nadu,24,Verified,Premium
+C01759,48,Kolkata,Karnataka,22,Verified,Regular
+C01760,48,Mumbai,Madhya Pradesh,32,Verified,Regular
+C01761,38,Bengaluru,Maharashtra,44,Verified,Premium
+C01762,39,Bengaluru,Karnataka,33,Verified,New
+C01763,18,Bengaluru,Delhi,19,Verified,Regular
+C01764,49,Jaipur,Uttar Pradesh,54,Verified,Premium
+C01765,48,Pune,Tamil Nadu,75,Verified,New
+C01766,67,Bhopal,Madhya Pradesh,40,Verified,Regular
+C01767,44,Hyderabad,West Bengal,65,Verified,Regular
+C01768,42,Bhopal,Maharashtra,33,Verified,Premium
+C01769,21,Mumbai,Maharashtra,85,Verified,Premium
+C01770,28,Pune,Karnataka,78,Verified,Premium
+C01771,35,Jaipur,Maharashtra,116,Verified,New
+C01772,37,Pune,West Bengal,7,Verified,Regular
+C01773,37,Bhopal,Madhya Pradesh,103,Verified,Premium
+C01774,38,Hyderabad,Maharashtra,41,Pending,Regular
+C01775,58,Mumbai,Madhya Pradesh,8,Verified,Regular
+C01776,24,Jaipur,Madhya Pradesh,83,Verified,New
+C01777,35,Mumbai,Maharashtra,21,Verified,Premium
+C01778,26,Jaipur,Tamil Nadu,22,Verified,New
+C01779,34,Jaipur,Delhi,118,Verified,Regular
+C01780,54,Lucknow,Karnataka,27,Verified,Premium
+C01781,20,Chennai,Uttar Pradesh,66,Verified,Premium
+C01782,35,Lucknow,Delhi,25,Verified,Premium
+C01783,19,Delhi,Telangana,15,Verified,Regular
+C01784,68,Chennai,West Bengal,1,Verified,New
+C01785,56,Delhi,Karnataka,2,Verified,Regular
+C01786,30,Jaipur,Madhya Pradesh,57,Verified,New
+C01787,28,Jaipur,West Bengal,53,Verified,Premium
+C01788,23,Lucknow,Maharashtra,5,Verified,Regular
+C01789,43,Jaipur,Karnataka,42,Verified,Regular
+C01790,57,Hyderabad,Rajasthan,33,Verified,New
+C01791,48,Mumbai,Uttar Pradesh,69,Verified,Regular
+C01792,64,Bhopal,Madhya Pradesh,120,Verified,Premium
+C01793,36,Chennai,Uttar Pradesh,83,Verified,Regular
+C01794,32,Mumbai,Maharashtra,111,Verified,New
+C01795,43,Bhopal,Rajasthan,24,Verified,New
+C01796,28,Bhopal,Delhi,26,Verified,Regular
+C01797,69,Chennai,Maharashtra,91,Verified,New
+C01798,27,Jaipur,West Bengal,38,Verified,Premium
+C01799,43,Mumbai,Tamil Nadu,102,Verified,Regular
+C01800,45,Mumbai,West Bengal,56,Verified,New
+C01801,21,Bengaluru,Uttar Pradesh,25,Verified,Regular
+C01802,42,Kolkata,Maharashtra,102,Verified,Regular
+C01803,42,Delhi,Maharashtra,67,Verified,Regular
+C01804,31,Mumbai,Uttar Pradesh,97,Verified,Regular
+C01805,24,Kolkata,Tamil Nadu,55,Verified,New
+C01806,20,Jaipur,Maharashtra,16,Verified,Regular
+C01807,18,Jaipur,Tamil Nadu,82,Verified,Regular
+C01808,43,Jaipur,Madhya Pradesh,15,Pending,Premium
+C01809,22,Lucknow,Maharashtra,80,Verified,Regular
+C01810,68,Kolkata,Uttar Pradesh,51,Verified,Regular
+C01811,30,Pune,Uttar Pradesh,95,Verified,Regular
+C01812,52,Lucknow,Uttar Pradesh,105,Verified,Regular
+C01813,53,Hyderabad,Tamil Nadu,49,Verified,Regular
+C01814,44,Mumbai,Maharashtra,106,Verified,Regular
+C01815,64,Jaipur,Telangana,14,Verified,New
+C01816,23,Bengaluru,Karnataka,13,Verified,Premium
+C01817,30,Bhopal,Uttar Pradesh,120,Verified,Premium
+C01818,31,Chennai,Maharashtra,69,Verified,Regular
+C01819,25,Lucknow,Rajasthan,55,Verified,Regular
+C01820,33,Mumbai,Delhi,19,Pending,New
+C01821,34,Kolkata,Rajasthan,35,Verified,Regular
+C01822,58,Chennai,West Bengal,83,Pending,Regular
+C01823,33,Chennai,Madhya Pradesh,99,Verified,New
+C01824,64,Bengaluru,Delhi,110,Verified,Regular
+C01825,58,Bhopal,Maharashtra,49,Verified,Regular
+C01826,65,Hyderabad,Maharashtra,55,Verified,Regular
+C01827,23,Lucknow,Maharashtra,20,Verified,Regular
+C01828,70,Chennai,Maharashtra,10,Verified,New
+C01829,50,Mumbai,Tamil Nadu,53,Verified,New
+C01830,70,Lucknow,Karnataka,70,Verified,Regular
+C01831,36,Delhi,West Bengal,13,Verified,Regular
+C01832,68,Bengaluru,Karnataka,50,Verified,New
+C01833,49,Lucknow,Tamil Nadu,77,Verified,Regular
+C01834,21,Lucknow,West Bengal,98,Pending,Regular
+C01835,39,Bhopal,Maharashtra,113,Verified,Regular
+C01836,25,Chennai,Rajasthan,41,Verified,Regular
+C01837,67,Jaipur,Rajasthan,48,Verified,Regular
+C01838,34,Hyderabad,Maharashtra,105,Verified,Regular
+C01839,29,Jaipur,Maharashtra,84,Rejected,Regular
+C01840,47,Pune,Uttar Pradesh,33,Verified,Regular
+C01841,40,Mumbai,Karnataka,83,Verified,New
+C01842,23,Chennai,Uttar Pradesh,19,Rejected,New
+C01843,61,Chennai,Tamil Nadu,54,Verified,Regular
+C01844,62,Bengaluru,Telangana,37,Verified,Regular
+C01845,57,Hyderabad,Karnataka,120,Verified,Regular
+C01846,50,Pune,West Bengal,5,Verified,Regular
+C01847,39,Mumbai,Delhi,103,Verified,Regular
+C01848,46,Delhi,Tamil Nadu,34,Verified,Regular
+C01849,45,Jaipur,Telangana,5,Verified,Regular
+C01850,26,Hyderabad,Delhi,80,Pending,New
+C01851,22,Kolkata,Telangana,82,Rejected,Regular
+C01852,31,Pune,Maharashtra,18,Verified,Regular
+C01853,42,Pune,West Bengal,5,Verified,Regular
+C01854,26,Chennai,Maharashtra,14,Verified,Regular
+C01855,23,Chennai,Uttar Pradesh,50,Verified,Regular
+C01856,63,Lucknow,Uttar Pradesh,16,Verified,Regular
+C01857,37,Bhopal,West Bengal,85,Verified,Premium
+C01858,48,Bengaluru,Madhya Pradesh,10,Verified,Regular
+C01859,45,Kolkata,Tamil Nadu,95,Verified,Regular
+C01860,56,Bhopal,Uttar Pradesh,105,Verified,New
+C01861,57,Mumbai,Rajasthan,87,Verified,Regular
+C01862,33,Jaipur,Maharashtra,114,Verified,Regular
+C01863,62,Chennai,Delhi,113,Verified,Regular
+C01864,37,Bhopal,Maharashtra,6,Verified,Regular
+C01865,62,Pune,Madhya Pradesh,42,Verified,Regular
+C01866,39,Lucknow,Madhya Pradesh,92,Verified,Regular
+C01867,23,Delhi,Tamil Nadu,41,Verified,Regular
+C01868,58,Delhi,Karnataka,89,Verified,Regular
+C01869,19,Bhopal,Rajasthan,93,Verified,Regular
+C01870,58,Pune,Maharashtra,120,Verified,Regular
+C01871,20,Pune,Delhi,40,Verified,Premium
+C01872,28,Delhi,Maharashtra,42,Verified,New
+C01873,49,Bengaluru,Madhya Pradesh,3,Verified,Regular
+C01874,67,Lucknow,Telangana,35,Verified,Premium
+C01875,39,Hyderabad,Tamil Nadu,34,Verified,Regular
+C01876,24,Pune,Telangana,55,Verified,Regular
+C01877,30,Hyderabad,Tamil Nadu,51,Verified,Premium
+C01878,65,Bengaluru,Maharashtra,103,Verified,New
+C01879,56,Delhi,Maharashtra,93,Verified,Regular
+C01880,23,Bhopal,Maharashtra,88,Verified,New
+C01881,38,Bhopal,Telangana,1,Verified,Regular
+C01882,32,Delhi,Karnataka,57,Verified,Regular
+C01883,27,Hyderabad,Rajasthan,88,Verified,Regular
+C01884,62,Pune,Delhi,30,Verified,Premium
+C01885,50,Hyderabad,Maharashtra,51,Pending,Regular
+C01886,27,Jaipur,Maharashtra,88,Pending,Regular
+C01887,52,Bengaluru,Uttar Pradesh,96,Verified,Premium
+C01888,39,Mumbai,Telangana,103,Verified,Regular
+C01889,21,Hyderabad,Delhi,52,Verified,Regular
+C01890,41,Pune,Uttar Pradesh,48,Verified,New
+C01891,27,Delhi,Delhi,46,Verified,Regular
+C01892,30,Lucknow,Telangana,81,Verified,Regular
+C01893,64,Mumbai,Maharashtra,51,Verified,Regular
+C01894,55,Mumbai,West Bengal,49,Verified,Regular
+C01895,25,Pune,West Bengal,21,Verified,Regular
+C01896,63,Pune,Rajasthan,58,Verified,Regular
+C01897,48,Bengaluru,Karnataka,29,Pending,Regular
+C01898,64,Bengaluru,Telangana,63,Verified,Premium
+C01899,57,Mumbai,Madhya Pradesh,107,Verified,Regular
+C01900,35,Kolkata,Uttar Pradesh,94,Pending,Regular
+C01901,46,Hyderabad,Maharashtra,58,Verified,Regular
+C01902,46,Delhi,West Bengal,118,Verified,Regular
+C01903,56,Hyderabad,Uttar Pradesh,118,Verified,Regular
+C01904,31,Bhopal,Maharashtra,54,Verified,Regular
+C01905,35,Bengaluru,West Bengal,92,Verified,Regular
+C01906,30,Lucknow,Maharashtra,42,Verified,Regular
+C01907,33,Bengaluru,Maharashtra,106,Verified,Regular
+C01908,26,Delhi,Maharashtra,45,Verified,New
+C01909,19,Bengaluru,Delhi,31,Rejected,Regular
+C01910,67,Hyderabad,Madhya Pradesh,17,Verified,Regular
+C01911,21,Delhi,West Bengal,102,Verified,Regular
+C01912,65,Pune,Rajasthan,36,Verified,Regular
+C01913,18,Hyderabad,Karnataka,98,Verified,Regular
+C01914,59,Jaipur,Madhya Pradesh,11,Verified,Premium
+C01915,35,Chennai,Delhi,61,Verified,Premium
+C01916,45,Chennai,Madhya Pradesh,52,Verified,Regular
+C01917,32,Chennai,Maharashtra,53,Verified,Regular
+C01918,44,Delhi,Maharashtra,21,Verified,Regular
+C01919,41,Jaipur,Maharashtra,9,Verified,Regular
+C01920,46,Delhi,Rajasthan,42,Verified,Premium
+C01921,38,Jaipur,Karnataka,57,Verified,New
+C01922,46,Bhopal,Tamil Nadu,96,Verified,New
+C01923,61,Jaipur,Tamil Nadu,56,Verified,Regular
+C01924,41,Chennai,Rajasthan,30,Verified,Regular
+C01925,37,Hyderabad,Telangana,32,Verified,Regular
+C01926,24,Lucknow,Maharashtra,74,Verified,Regular
+C01927,37,Bengaluru,Telangana,53,Verified,New
+C01928,24,Chennai,Karnataka,109,Pending,Regular
+C01929,27,Jaipur,Rajasthan,53,Verified,Regular
+C01930,68,Bhopal,Rajasthan,69,Pending,Regular
+C01931,22,Bhopal,Maharashtra,8,Verified,Regular
+C01932,43,Mumbai,Rajasthan,24,Verified,Regular
+C01933,62,Lucknow,Maharashtra,103,Verified,Regular
+C01934,68,Delhi,West Bengal,42,Verified,Regular
+C01935,25,Pune,Telangana,51,Verified,Regular
+C01936,26,Bhopal,Telangana,71,Verified,Regular
+C01937,37,Kolkata,Tamil Nadu,7,Verified,Regular
+C01938,47,Bhopal,Telangana,61,Verified,Regular
+C01939,68,Hyderabad,Rajasthan,42,Verified,Regular
+C01940,29,Hyderabad,Madhya Pradesh,18,Verified,New
+C01941,26,Hyderabad,Uttar Pradesh,51,Verified,Regular
+C01942,31,Hyderabad,Tamil Nadu,54,Verified,Premium
+C01943,64,Kolkata,Maharashtra,23,Verified,Regular
+C01944,19,Chennai,Tamil Nadu,66,Verified,Regular
+C01945,38,Jaipur,Rajasthan,90,Verified,Regular
+C01946,24,Chennai,Maharashtra,33,Verified,Regular
+C01947,26,Hyderabad,Tamil Nadu,116,Verified,Regular
+C01948,66,Delhi,Tamil Nadu,74,Verified,Regular
+C01949,18,Pune,Telangana,93,Verified,Regular
+C01950,35,Lucknow,Maharashtra,9,Verified,Regular
+C01951,66,Lucknow,West Bengal,93,Verified,Premium
+C01952,50,Bengaluru,Tamil Nadu,41,Pending,Regular
+C01953,21,Chennai,Uttar Pradesh,86,Verified,Regular
+C01954,42,Jaipur,Uttar Pradesh,97,Verified,Regular
+C01955,69,Kolkata,Tamil Nadu,31,Verified,Regular
+C01956,39,Mumbai,Madhya Pradesh,32,Verified,New
+C01957,46,Pune,Delhi,8,Verified,Regular
+C01958,46,Mumbai,Madhya Pradesh,73,Verified,New
+C01959,53,Delhi,Karnataka,93,Verified,Regular
+C01960,27,Kolkata,Maharashtra,50,Verified,Premium
+C01961,62,Delhi,Karnataka,20,Verified,Premium
+C01962,70,Hyderabad,Tamil Nadu,38,Verified,New
+C01963,25,Pune,Telangana,49,Verified,Regular
+C01964,61,Kolkata,Rajasthan,110,Verified,New
+C01965,61,Chennai,Maharashtra,15,Verified,Premium
+C01966,57,Mumbai,Uttar Pradesh,42,Verified,Regular
+C01967,37,Jaipur,Madhya Pradesh,77,Verified,Regular
+C01968,42,Bhopal,Maharashtra,29,Verified,Regular
+C01969,62,Lucknow,Maharashtra,107,Verified,Regular
+C01970,26,Jaipur,West Bengal,110,Verified,Regular
+C01971,61,Chennai,Delhi,46,Verified,Regular
+C01972,66,Lucknow,Rajasthan,90,Verified,New
+C01973,54,Chennai,Karnataka,91,Verified,New
+C01974,36,Delhi,West Bengal,82,Pending,New
+C01975,47,Lucknow,Telangana,23,Verified,Regular
+C01976,20,Hyderabad,Rajasthan,6,Verified,Premium
+C01977,67,Bhopal,Rajasthan,42,Verified,Regular
+C01978,36,Hyderabad,Karnataka,16,Verified,Regular
+C01979,21,Lucknow,West Bengal,36,Verified,Regular
+C01980,60,Pune,Tamil Nadu,77,Verified,Regular
+C01981,52,Chennai,Karnataka,71,Pending,Premium
+C01982,51,Bengaluru,Maharashtra,26,Pending,Regular
+C01983,20,Lucknow,Madhya Pradesh,3,Verified,Premium
+C01984,57,Mumbai,Maharashtra,28,Verified,Regular
+C01985,51,Chennai,Madhya Pradesh,55,Verified,Regular
+C01986,60,Hyderabad,Uttar Pradesh,94,Verified,Regular
+C01987,61,Pune,Maharashtra,44,Verified,Regular
+C01988,29,Bengaluru,West Bengal,35,Verified,Regular
+C01989,29,Kolkata,Telangana,67,Verified,Premium
+C01990,66,Hyderabad,Delhi,9,Verified,Premium
+C01991,46,Delhi,Maharashtra,28,Verified,Regular
+C01992,41,Delhi,Uttar Pradesh,5,Verified,Premium
+C01993,33,Kolkata,Karnataka,64,Verified,Premium
+C01994,51,Bengaluru,Rajasthan,54,Verified,Regular
+C01995,57,Hyderabad,Rajasthan,70,Verified,New
+C01996,18,Kolkata,Rajasthan,75,Verified,New
+C01997,47,Hyderabad,Telangana,48,Verified,New
+C01998,70,Hyderabad,Telangana,105,Verified,New
+C01999,32,Bengaluru,Tamil Nadu,111,Verified,Premium
+C02000,32,Hyderabad,Uttar Pradesh,14,Verified,Regular
+C02001,64,Kolkata,Madhya Pradesh,111,Verified,Regular
+C02002,21,Pune,Tamil Nadu,24,Verified,Regular
+C02003,39,Bhopal,Madhya Pradesh,30,Verified,Regular
+C02004,42,Jaipur,Maharashtra,64,Verified,Regular
+C02005,60,Mumbai,Telangana,4,Verified,Regular
+C02006,24,Hyderabad,Maharashtra,44,Verified,Regular
+C02007,41,Bengaluru,West Bengal,24,Verified,Regular
+C02008,26,Pune,West Bengal,58,Verified,New
+C02009,59,Bengaluru,Madhya Pradesh,98,Verified,Regular
+C02010,51,Bhopal,Rajasthan,111,Verified,New
+C02011,44,Bengaluru,Maharashtra,26,Verified,Regular
+C02012,38,Pune,Maharashtra,66,Pending,Regular
+C02013,26,Delhi,Rajasthan,57,Verified,Regular
+C02014,66,Bhopal,Tamil Nadu,50,Verified,Regular
+C02015,52,Bhopal,Tamil Nadu,76,Verified,New
+C02016,34,Jaipur,Uttar Pradesh,119,Pending,Premium
+C02017,39,Hyderabad,West Bengal,49,Verified,Premium
+C02018,56,Mumbai,West Bengal,8,Verified,Regular
+C02019,56,Jaipur,Tamil Nadu,110,Verified,Regular
+C02020,42,Chennai,Karnataka,112,Verified,New
+C02021,34,Bhopal,Maharashtra,39,Rejected,Premium
+C02022,52,Kolkata,Madhya Pradesh,61,Pending,Regular
+C02023,52,Pune,West Bengal,104,Verified,New
+C02024,49,Bhopal,Rajasthan,61,Verified,Regular
+C02025,21,Lucknow,Delhi,58,Verified,New
+C02026,43,Chennai,Madhya Pradesh,111,Verified,Regular
+C02027,50,Mumbai,Karnataka,100,Verified,Regular
+C02028,68,Mumbai,Madhya Pradesh,61,Verified,New
+C02029,45,Chennai,Tamil Nadu,20,Verified,Regular
+C02030,36,Pune,Madhya Pradesh,53,Verified,Regular
+C02031,47,Mumbai,Uttar Pradesh,82,Verified,Regular
+C02032,27,Delhi,Rajasthan,33,Verified,Regular
+C02033,22,Jaipur,Madhya Pradesh,65,Verified,Premium
+C02034,53,Jaipur,West Bengal,80,Verified,Regular
+C02035,70,Mumbai,Uttar Pradesh,11,Verified,Premium
+C02036,62,Pune,Delhi,69,Verified,Regular
+C02037,48,Mumbai,Maharashtra,89,Verified,Premium
+C02038,20,Jaipur,Maharashtra,26,Verified,Regular
+C02039,70,Lucknow,Uttar Pradesh,66,Verified,Regular
+C02040,41,Lucknow,Rajasthan,86,Pending,New
+C02041,33,Pune,Maharashtra,6,Verified,Premium
+C02042,65,Kolkata,Maharashtra,78,Verified,Premium
+C02043,57,Bhopal,West Bengal,32,Verified,Regular
+C02044,57,Kolkata,Uttar Pradesh,48,Verified,Regular
+C02045,32,Chennai,Uttar Pradesh,78,Pending,Regular
+C02046,70,Jaipur,Delhi,1,Pending,Regular
+C02047,42,Pune,Maharashtra,3,Verified,Regular
+C02048,46,Lucknow,Telangana,54,Verified,Regular
+C02049,57,Pune,Rajasthan,114,Verified,Regular
+C02050,52,Lucknow,Maharashtra,1,Verified,New
+C02051,27,Mumbai,Madhya Pradesh,95,Pending,Premium
+C02052,34,Mumbai,Tamil Nadu,9,Verified,New
+C02053,37,Mumbai,West Bengal,59,Verified,Regular
+C02054,68,Pune,Delhi,52,Verified,New
+C02055,55,Jaipur,Madhya Pradesh,57,Verified,New
+C02056,37,Bengaluru,Delhi,10,Verified,New
+C02057,56,Delhi,Telangana,91,Verified,Regular
+C02058,57,Lucknow,Uttar Pradesh,34,Verified,Regular
+C02059,38,Jaipur,Madhya Pradesh,93,Verified,Regular
+C02060,39,Kolkata,Tamil Nadu,79,Verified,Regular
+C02061,65,Chennai,Tamil Nadu,67,Verified,Regular
+C02062,47,Chennai,Maharashtra,38,Verified,New
+C02063,25,Mumbai,Madhya Pradesh,79,Verified,New
+C02064,56,Delhi,Maharashtra,120,Verified,Regular
+C02065,49,Lucknow,Maharashtra,111,Verified,Regular
+C02066,44,Hyderabad,Tamil Nadu,110,Verified,Regular
+C02067,56,Jaipur,Maharashtra,27,Verified,Regular
+C02068,66,Jaipur,Delhi,71,Pending,Regular
+C02069,35,Hyderabad,West Bengal,48,Verified,New
+C02070,40,Bengaluru,Rajasthan,117,Verified,Regular
+C02071,28,Kolkata,Karnataka,115,Verified,New
+C02072,52,Mumbai,Rajasthan,105,Verified,Regular
+C02073,39,Chennai,West Bengal,20,Verified,Regular
+C02074,36,Lucknow,Karnataka,39,Verified,Regular
+C02075,54,Jaipur,Rajasthan,86,Verified,New
+C02076,39,Jaipur,Maharashtra,90,Verified,Regular
+C02077,42,Mumbai,Uttar Pradesh,43,Verified,New
+C02078,41,Delhi,Delhi,17,Rejected,Regular
+C02079,31,Bengaluru,Karnataka,17,Verified,New
+C02080,24,Bengaluru,Telangana,83,Pending,New
+C02081,61,Delhi,Telangana,55,Verified,Regular
+C02082,22,Bhopal,Uttar Pradesh,59,Verified,New
+C02083,35,Delhi,Rajasthan,98,Verified,Regular
+C02084,53,Jaipur,Maharashtra,3,Verified,Regular
+C02085,24,Pune,Maharashtra,91,Verified,Regular
+C02086,52,Kolkata,Uttar Pradesh,33,Verified,Premium
+C02087,56,Bengaluru,Tamil Nadu,112,Verified,Regular
+C02088,53,Hyderabad,Karnataka,115,Verified,Regular
+C02089,34,Kolkata,Delhi,61,Verified,Regular
+C02090,19,Bengaluru,Telangana,38,Verified,New
+C02091,65,Kolkata,West Bengal,28,Verified,Regular
+C02092,35,Mumbai,Tamil Nadu,22,Verified,New
+C02093,60,Mumbai,Tamil Nadu,120,Verified,Premium
+C02094,28,Jaipur,Tamil Nadu,23,Verified,Regular
+C02095,26,Kolkata,Madhya Pradesh,54,Verified,Regular
+C02096,59,Mumbai,Madhya Pradesh,58,Verified,Regular
+C02097,67,Lucknow,Delhi,82,Verified,New
+C02098,63,Mumbai,Delhi,102,Verified,Regular
+C02099,57,Bhopal,Karnataka,67,Verified,Regular
+C02100,31,Jaipur,Uttar Pradesh,91,Verified,Regular
+C02101,66,Bhopal,Tamil Nadu,69,Verified,Regular
+C02102,53,Bhopal,Uttar Pradesh,53,Verified,New
+C02103,27,Hyderabad,West Bengal,19,Verified,Regular
+C02104,24,Jaipur,Maharashtra,26,Verified,Regular
+C02105,64,Bengaluru,Karnataka,52,Verified,New
+C02106,32,Chennai,Telangana,6,Verified,Premium
+C02107,58,Bengaluru,Delhi,38,Verified,Regular
+C02108,25,Chennai,Maharashtra,56,Verified,Regular
+C02109,32,Lucknow,Karnataka,57,Verified,Premium
+C02110,33,Chennai,Karnataka,98,Verified,Regular
+C02111,32,Mumbai,Maharashtra,117,Pending,Premium
+C02112,53,Hyderabad,Rajasthan,88,Verified,Regular
+C02113,66,Jaipur,Madhya Pradesh,10,Verified,Regular
+C02114,66,Pune,Tamil Nadu,50,Verified,Regular
+C02115,57,Pune,Maharashtra,88,Verified,New
+C02116,28,Chennai,Madhya Pradesh,72,Verified,Regular
+C02117,68,Bengaluru,Maharashtra,55,Verified,New
+C02118,46,Pune,West Bengal,53,Verified,New
+C02119,46,Kolkata,Tamil Nadu,49,Verified,Regular
+C02120,55,Lucknow,Maharashtra,70,Verified,Regular
+C02121,58,Kolkata,Maharashtra,22,Verified,New
+C02122,68,Bhopal,Rajasthan,63,Verified,Regular
+C02123,48,Lucknow,West Bengal,25,Pending,Premium
+C02124,50,Mumbai,Maharashtra,82,Verified,Regular
+C02125,57,Hyderabad,Maharashtra,104,Verified,Regular
+C02126,31,Hyderabad,Madhya Pradesh,61,Rejected,Regular
+C02127,34,Mumbai,Uttar Pradesh,47,Verified,Regular
+C02128,51,Delhi,Delhi,113,Verified,Regular
+C02129,21,Jaipur,Karnataka,80,Verified,Premium
+C02130,34,Hyderabad,Madhya Pradesh,52,Verified,Regular
+C02131,56,Delhi,Telangana,4,Verified,Regular
+C02132,69,Bengaluru,Uttar Pradesh,2,Verified,Premium
+C02133,45,Bengaluru,Rajasthan,27,Verified,Regular
+C02134,39,Delhi,Uttar Pradesh,29,Verified,Regular
+C02135,41,Delhi,Maharashtra,87,Verified,Regular
+C02136,54,Jaipur,Tamil Nadu,61,Verified,New
+C02137,46,Lucknow,Maharashtra,120,Verified,Regular
+C02138,19,Chennai,Uttar Pradesh,65,Verified,Regular
+C02139,46,Kolkata,Karnataka,109,Verified,Regular
+C02140,39,Bhopal,Telangana,67,Verified,Regular
+C02141,55,Lucknow,Delhi,43,Verified,Regular
+C02142,64,Mumbai,Rajasthan,86,Verified,New
+C02143,69,Bhopal,Madhya Pradesh,54,Verified,Premium
+C02144,50,Mumbai,Delhi,33,Verified,New
+C02145,37,Mumbai,Karnataka,57,Verified,Premium
+C02146,41,Chennai,Telangana,80,Verified,Regular
+C02147,27,Jaipur,Uttar Pradesh,46,Verified,Regular
+C02148,67,Mumbai,Tamil Nadu,85,Verified,Regular
+C02149,62,Bengaluru,Karnataka,118,Verified,Regular
+C02150,63,Bengaluru,Telangana,50,Verified,Regular
+C02151,35,Hyderabad,Maharashtra,36,Verified,Regular
+C02152,35,Bhopal,Telangana,49,Verified,Regular
+C02153,63,Hyderabad,Delhi,101,Rejected,New
+C02154,46,Bengaluru,Uttar Pradesh,22,Verified,Regular
+C02155,55,Delhi,Tamil Nadu,117,Verified,Premium
+C02156,43,Delhi,Karnataka,50,Verified,Regular
+C02157,41,Delhi,Rajasthan,101,Verified,Regular
+C02158,51,Pune,Rajasthan,95,Pending,New
+C02159,61,Chennai,Delhi,95,Verified,Premium
+C02160,35,Chennai,Maharashtra,110,Verified,Regular
+C02161,60,Lucknow,Maharashtra,23,Verified,Regular
+C02162,30,Pune,Rajasthan,72,Verified,Regular
+C02163,39,Delhi,West Bengal,12,Verified,Regular
+C02164,66,Hyderabad,Rajasthan,36,Verified,Regular
+C02165,68,Hyderabad,West Bengal,5,Pending,New
+C02166,66,Lucknow,Tamil Nadu,82,Verified,Regular
+C02167,34,Hyderabad,Maharashtra,73,Verified,Premium
+C02168,62,Delhi,Rajasthan,89,Verified,Premium
+C02169,67,Jaipur,Telangana,22,Verified,Premium
+C02170,69,Chennai,Madhya Pradesh,40,Verified,Premium
+C02171,19,Mumbai,Uttar Pradesh,82,Verified,Regular
+C02172,57,Kolkata,Uttar Pradesh,100,Verified,Premium
+C02173,70,Bengaluru,Madhya Pradesh,107,Verified,Premium
+C02174,58,Lucknow,Telangana,9,Verified,Regular
+C02175,30,Lucknow,Delhi,49,Verified,Regular
+C02176,58,Hyderabad,Tamil Nadu,2,Verified,New
+C02177,23,Pune,Rajasthan,99,Verified,Regular
+C02178,43,Pune,Rajasthan,15,Pending,Regular
+C02179,51,Kolkata,Telangana,99,Pending,Regular
+C02180,42,Mumbai,Karnataka,19,Verified,Regular
+C02181,55,Hyderabad,Tamil Nadu,2,Verified,Regular
+C02182,30,Delhi,Uttar Pradesh,106,Verified,New
+C02183,50,Kolkata,Maharashtra,53,Verified,Premium
+C02184,52,Mumbai,Telangana,51,Verified,Regular
+C02185,51,Pune,Karnataka,78,Verified,New
+C02186,33,Jaipur,Uttar Pradesh,33,Verified,New
+C02187,34,Bhopal,Tamil Nadu,83,Verified,Premium
+C02188,31,Bengaluru,Maharashtra,52,Verified,Premium
+C02189,42,Mumbai,Karnataka,33,Verified,New
+C02190,49,Jaipur,Maharashtra,48,Verified,New
+C02191,37,Mumbai,Tamil Nadu,1,Verified,Regular
+C02192,39,Mumbai,Madhya Pradesh,37,Verified,New
+C02193,33,Bhopal,Maharashtra,71,Verified,Regular
+C02194,29,Lucknow,Uttar Pradesh,17,Verified,New
+C02195,52,Jaipur,Rajasthan,15,Verified,Regular
+C02196,61,Lucknow,Uttar Pradesh,79,Pending,Regular
+C02197,33,Mumbai,Telangana,52,Verified,Regular
+C02198,63,Mumbai,Madhya Pradesh,17,Verified,Regular
+C02199,48,Hyderabad,Karnataka,90,Verified,New
+C02200,26,Mumbai,Tamil Nadu,94,Verified,Regular
+C02201,37,Lucknow,West Bengal,5,Verified,New
+C02202,18,Mumbai,Karnataka,25,Verified,New
+C02203,20,Pune,Karnataka,45,Verified,Premium
+C02204,35,Lucknow,Delhi,88,Rejected,Regular
+C02205,42,Jaipur,Maharashtra,9,Verified,Regular
+C02206,60,Bengaluru,Maharashtra,97,Verified,New
+C02207,25,Chennai,Madhya Pradesh,39,Verified,Regular
+C02208,62,Pune,Karnataka,16,Verified,Premium
+C02209,30,Jaipur,Tamil Nadu,104,Verified,Regular
+C02210,25,Chennai,Madhya Pradesh,11,Verified,Regular
+C02211,55,Bengaluru,Rajasthan,16,Verified,Regular
+C02212,59,Jaipur,Maharashtra,114,Verified,Regular
+C02213,50,Lucknow,Maharashtra,63,Verified,Premium
+C02214,24,Chennai,Delhi,56,Verified,Regular
+C02215,24,Mumbai,Karnataka,83,Verified,New
+C02216,38,Pune,Karnataka,76,Verified,Regular
+C02217,41,Lucknow,West Bengal,74,Verified,Regular
+C02218,70,Bhopal,Delhi,3,Verified,New
+C02219,33,Chennai,Karnataka,67,Verified,Regular
+C02220,28,Delhi,Karnataka,34,Verified,New
+C02221,68,Pune,Telangana,97,Verified,Regular
+C02222,26,Lucknow,West Bengal,61,Verified,Premium
+C02223,19,Bhopal,Telangana,15,Verified,Regular
+C02224,40,Mumbai,Telangana,107,Verified,Regular
+C02225,39,Bengaluru,Maharashtra,35,Verified,Regular
+C02226,50,Chennai,West Bengal,33,Verified,Regular
+C02227,64,Mumbai,Maharashtra,113,Verified,Regular
+C02228,67,Lucknow,Uttar Pradesh,94,Verified,Regular
+C02229,33,Delhi,Madhya Pradesh,104,Verified,Regular
+C02230,69,Kolkata,West Bengal,80,Rejected,Premium
+C02231,51,Bhopal,Maharashtra,110,Verified,Regular
+C02232,21,Kolkata,West Bengal,14,Verified,Regular
+C02233,67,Jaipur,Tamil Nadu,72,Verified,Premium
+C02234,25,Bengaluru,Telangana,36,Verified,New
+C02235,49,Lucknow,Telangana,48,Verified,New
+C02236,59,Chennai,Delhi,29,Verified,Regular
+C02237,31,Mumbai,Uttar Pradesh,25,Verified,New
+C02238,32,Hyderabad,Telangana,54,Verified,New
+C02239,43,Hyderabad,Karnataka,111,Verified,Regular
+C02240,64,Pune,Madhya Pradesh,77,Verified,Regular
+C02241,29,Bengaluru,Maharashtra,42,Verified,Regular
+C02242,53,Chennai,West Bengal,53,Verified,Regular
+C02243,41,Chennai,Karnataka,64,Verified,Regular
+C02244,23,Hyderabad,Karnataka,30,Verified,Regular
+C02245,55,Kolkata,Rajasthan,63,Verified,Regular
+C02246,62,Hyderabad,Tamil Nadu,84,Rejected,Regular
+C02247,48,Jaipur,Delhi,30,Verified,Regular
+C02248,27,Bengaluru,Uttar Pradesh,71,Verified,Premium
+C02249,26,Lucknow,Tamil Nadu,86,Verified,Regular
+C02250,40,Hyderabad,West Bengal,63,Verified,New
+C02251,44,Mumbai,Telangana,36,Verified,Premium
+C02252,47,Delhi,Maharashtra,67,Verified,Premium
+C02253,30,Lucknow,Rajasthan,96,Verified,Regular
+C02254,44,Lucknow,Uttar Pradesh,27,Verified,New
+C02255,33,Bengaluru,Karnataka,69,Verified,Regular
+C02256,54,Kolkata,West Bengal,82,Verified,Regular
+C02257,60,Pune,Madhya Pradesh,39,Verified,Regular
+C02258,52,Delhi,West Bengal,47,Verified,Regular
+C02259,18,Chennai,Delhi,107,Verified,New
+C02260,70,Kolkata,Delhi,44,Verified,Regular
+C02261,19,Bhopal,Karnataka,72,Verified,Premium
+C02262,70,Lucknow,Delhi,18,Verified,New
+C02263,19,Mumbai,Rajasthan,112,Verified,Regular
+C02264,45,Bengaluru,Madhya Pradesh,72,Verified,Regular
+C02265,23,Chennai,Maharashtra,92,Verified,Regular
+C02266,23,Delhi,Maharashtra,73,Verified,Regular
+C02267,54,Pune,Rajasthan,43,Verified,Regular
+C02268,56,Mumbai,Tamil Nadu,41,Verified,Regular
+C02269,24,Delhi,Tamil Nadu,85,Pending,Regular
+C02270,69,Mumbai,Maharashtra,104,Verified,New
+C02271,34,Bengaluru,Telangana,16,Verified,Regular
+C02272,34,Jaipur,Maharashtra,102,Pending,Regular
+C02273,33,Delhi,Maharashtra,100,Verified,Regular
+C02274,42,Bhopal,Uttar Pradesh,14,Verified,Regular
+C02275,27,Bengaluru,Maharashtra,13,Verified,Regular
+C02276,40,Mumbai,Karnataka,84,Verified,New
+C02277,29,Hyderabad,Karnataka,102,Verified,New
+C02278,20,Jaipur,Uttar Pradesh,48,Verified,Regular
+C02279,37,Delhi,Maharashtra,77,Verified,Regular
+C02280,53,Mumbai,Maharashtra,120,Verified,Regular
+C02281,58,Lucknow,West Bengal,39,Verified,New
+C02282,36,Pune,Karnataka,28,Verified,Regular
+C02283,35,Hyderabad,Rajasthan,119,Verified,Regular
+C02284,59,Jaipur,Maharashtra,34,Verified,Regular
+C02285,54,Lucknow,Delhi,57,Pending,Regular
+C02286,62,Hyderabad,Uttar Pradesh,54,Pending,Regular
+C02287,66,Pune,West Bengal,63,Verified,Regular
+C02288,61,Mumbai,Delhi,33,Verified,Regular
+C02289,67,Hyderabad,Tamil Nadu,82,Verified,Regular
+C02290,40,Pune,Maharashtra,84,Verified,Premium
+C02291,38,Delhi,West Bengal,25,Verified,Regular
+C02292,35,Bhopal,Rajasthan,58,Verified,New
+C02293,30,Bhopal,Karnataka,7,Verified,New
+C02294,57,Bengaluru,Telangana,27,Verified,New
+C02295,55,Hyderabad,Karnataka,119,Verified,New
+C02296,60,Delhi,Telangana,61,Rejected,Regular
+C02297,26,Pune,Karnataka,75,Verified,New
+C02298,44,Delhi,Karnataka,107,Verified,Regular
+C02299,29,Hyderabad,Tamil Nadu,86,Verified,New
+C02300,65,Pune,Uttar Pradesh,96,Verified,Regular
+C02301,32,Kolkata,Rajasthan,86,Verified,New
+C02302,25,Pune,Karnataka,60,Verified,Regular
+C02303,48,Bengaluru,Madhya Pradesh,76,Verified,Regular
+C02304,64,Jaipur,Karnataka,35,Verified,Regular
+C02305,66,Kolkata,Madhya Pradesh,107,Verified,Regular
+C02306,23,Jaipur,Telangana,22,Verified,Premium
+C02307,35,Chennai,Maharashtra,107,Verified,Regular
+C02308,26,Lucknow,Karnataka,106,Verified,New
+C02309,34,Hyderabad,Rajasthan,18,Verified,Regular
+C02310,46,Lucknow,Telangana,86,Verified,Regular
+C02311,32,Bengaluru,Uttar Pradesh,119,Verified,Regular
+C02312,21,Bengaluru,Maharashtra,69,Verified,Regular
+C02313,45,Pune,Maharashtra,41,Verified,Regular
+C02314,20,Pune,Delhi,106,Verified,New
+C02315,30,Jaipur,Uttar Pradesh,62,Verified,Premium
+C02316,18,Bengaluru,Tamil Nadu,15,Verified,New
+C02317,22,Lucknow,West Bengal,30,Verified,New
+C02318,41,Hyderabad,Uttar Pradesh,82,Pending,New
+C02319,63,Pune,Maharashtra,55,Verified,Regular
+C02320,59,Bhopal,Maharashtra,27,Verified,Premium
+C02321,23,Pune,Karnataka,96,Verified,Regular
+C02322,19,Kolkata,Karnataka,15,Verified,Premium
+C02323,35,Bhopal,Madhya Pradesh,27,Verified,Regular
+C02324,52,Bhopal,Madhya Pradesh,56,Pending,Regular
+C02325,57,Chennai,Tamil Nadu,5,Verified,Regular
+C02326,61,Chennai,Uttar Pradesh,47,Verified,New
+C02327,36,Delhi,Karnataka,110,Pending,Premium
+C02328,26,Pune,West Bengal,113,Verified,Regular
+C02329,19,Bhopal,Telangana,105,Verified,Regular
+C02330,25,Chennai,Karnataka,39,Verified,Regular
+C02331,21,Hyderabad,Karnataka,8,Verified,Regular
+C02332,63,Delhi,Tamil Nadu,98,Verified,Regular
+C02333,32,Hyderabad,Telangana,45,Verified,Regular
+C02334,61,Bengaluru,Karnataka,90,Verified,Regular
+C02335,47,Bhopal,Telangana,15,Verified,Regular
+C02336,46,Pune,Delhi,81,Verified,New
+C02337,42,Delhi,Madhya Pradesh,71,Verified,New
+C02338,61,Mumbai,Telangana,111,Verified,Regular
+C02339,20,Lucknow,Delhi,13,Verified,Premium
+C02340,22,Bhopal,Maharashtra,49,Verified,Premium
+C02341,40,Jaipur,Uttar Pradesh,119,Verified,Regular
+C02342,38,Delhi,Telangana,47,Verified,Regular
+C02343,46,Mumbai,Uttar Pradesh,79,Verified,New
+C02344,57,Delhi,West Bengal,20,Verified,Regular
+C02345,49,Jaipur,Rajasthan,88,Verified,Regular
+C02346,31,Jaipur,Karnataka,34,Verified,Regular
+C02347,35,Lucknow,Maharashtra,69,Verified,Regular
+C02348,57,Mumbai,Telangana,106,Verified,Regular
+C02349,28,Delhi,Madhya Pradesh,80,Verified,Regular
+C02350,44,Bhopal,Rajasthan,57,Verified,New
+C02351,46,Bhopal,Rajasthan,23,Verified,Regular
+C02352,57,Jaipur,Uttar Pradesh,41,Verified,Regular
+C02353,55,Delhi,Telangana,102,Pending,Regular
+C02354,42,Mumbai,Telangana,26,Verified,New
+C02355,34,Mumbai,Madhya Pradesh,79,Verified,New
+C02356,37,Kolkata,Maharashtra,59,Verified,New
+C02357,39,Lucknow,Karnataka,39,Verified,Regular
+C02358,29,Kolkata,Karnataka,86,Verified,Regular
+C02359,51,Bengaluru,Uttar Pradesh,44,Verified,Regular
+C02360,29,Jaipur,Maharashtra,35,Verified,Regular
+C02361,52,Mumbai,Maharashtra,64,Verified,New
+C02362,57,Lucknow,Rajasthan,91,Verified,Regular
+C02363,68,Lucknow,Maharashtra,104,Verified,New
+C02364,24,Jaipur,Delhi,76,Verified,Premium
+C02365,58,Lucknow,Madhya Pradesh,80,Verified,New
+C02366,22,Pune,Tamil Nadu,95,Verified,Regular
+C02367,35,Chennai,Rajasthan,33,Verified,New
+C02368,27,Hyderabad,Tamil Nadu,31,Verified,Regular
+C02369,26,Bhopal,Maharashtra,59,Pending,New
+C02370,27,Kolkata,Delhi,76,Pending,Premium
+C02371,20,Delhi,Rajasthan,78,Verified,New
+C02372,61,Bhopal,Maharashtra,19,Verified,Regular
+C02373,21,Mumbai,Maharashtra,94,Verified,Regular
+C02374,39,Pune,Telangana,44,Verified,Regular
+C02375,55,Delhi,Telangana,106,Verified,Regular
+C02376,70,Kolkata,Madhya Pradesh,87,Verified,Regular
+C02377,63,Chennai,West Bengal,118,Verified,Regular
+C02378,25,Chennai,West Bengal,76,Pending,Premium
+C02379,70,Kolkata,Telangana,64,Verified,New
+C02380,52,Jaipur,Telangana,23,Verified,Regular
+C02381,27,Hyderabad,West Bengal,48,Verified,Regular
+C02382,41,Bhopal,Maharashtra,104,Verified,New
+C02383,66,Chennai,Karnataka,46,Pending,Regular
+C02384,38,Delhi,West Bengal,7,Verified,Regular
+C02385,27,Mumbai,West Bengal,30,Verified,Regular
+C02386,64,Bengaluru,Maharashtra,72,Verified,Premium
+C02387,68,Kolkata,Rajasthan,76,Verified,Regular
+C02388,69,Pune,Maharashtra,119,Verified,Regular
+C02389,68,Hyderabad,Karnataka,113,Verified,New
+C02390,64,Chennai,Rajasthan,64,Verified,Premium
+C02391,42,Lucknow,Madhya Pradesh,67,Verified,Regular
+C02392,28,Pune,Tamil Nadu,97,Verified,Regular
+C02393,50,Mumbai,Karnataka,6,Verified,New
+C02394,29,Mumbai,Karnataka,72,Verified,Premium
+C02395,43,Chennai,Maharashtra,57,Verified,Regular
+C02396,52,Chennai,Maharashtra,94,Verified,Regular
+C02397,68,Lucknow,Tamil Nadu,97,Verified,Regular
+C02398,33,Pune,Maharashtra,79,Verified,Regular
+C02399,31,Jaipur,Maharashtra,79,Rejected,Regular
+C02400,56,Pune,Tamil Nadu,83,Verified,Premium
+C02401,18,Hyderabad,Rajasthan,70,Verified,Regular
+C02402,48,Kolkata,Uttar Pradesh,28,Verified,Regular
+C02403,57,Kolkata,Maharashtra,35,Verified,Regular
+C02404,47,Jaipur,Karnataka,90,Verified,Regular
+C02405,38,Delhi,Tamil Nadu,75,Verified,Regular
+C02406,61,Kolkata,Maharashtra,29,Verified,Regular
+C02407,37,Bengaluru,Madhya Pradesh,106,Pending,Regular
+C02408,55,Jaipur,West Bengal,118,Verified,Regular
+C02409,42,Jaipur,Maharashtra,76,Verified,Regular
+C02410,19,Kolkata,Maharashtra,28,Verified,Premium
+C02411,46,Bhopal,Maharashtra,113,Verified,New
+C02412,20,Pune,Delhi,29,Verified,Regular
+C02413,67,Mumbai,West Bengal,52,Verified,Premium
+C02414,49,Kolkata,Telangana,104,Verified,Regular
+C02415,37,Jaipur,Karnataka,63,Verified,Regular
+C02416,43,Delhi,West Bengal,30,Verified,Regular
+C02417,50,Delhi,Uttar Pradesh,10,Verified,Regular
+C02418,31,Bengaluru,Tamil Nadu,44,Verified,Regular
+C02419,33,Lucknow,Uttar Pradesh,81,Verified,New
+C02420,40,Pune,Rajasthan,86,Verified,Premium
+C02421,31,Bhopal,Rajasthan,27,Verified,Regular
+C02422,58,Lucknow,Uttar Pradesh,20,Verified,Regular
+C02423,23,Pune,Delhi,85,Verified,Regular
+C02424,61,Kolkata,Rajasthan,20,Verified,New
+C02425,36,Hyderabad,Madhya Pradesh,8,Verified,New
+C02426,47,Mumbai,Madhya Pradesh,59,Verified,Premium
+C02427,26,Hyderabad,Maharashtra,69,Rejected,Regular
+C02428,38,Pune,Rajasthan,30,Verified,New
+C02429,57,Delhi,Uttar Pradesh,26,Verified,Regular
+C02430,32,Bengaluru,Uttar Pradesh,29,Pending,Regular
+C02431,25,Mumbai,Uttar Pradesh,42,Verified,New
+C02432,45,Jaipur,Uttar Pradesh,2,Verified,Regular
+C02433,26,Lucknow,Telangana,2,Verified,Regular
+C02434,34,Lucknow,Rajasthan,45,Verified,Regular
+C02435,41,Hyderabad,Tamil Nadu,3,Verified,Premium
+C02436,47,Pune,Uttar Pradesh,39,Verified,Regular
+C02437,51,Bhopal,Uttar Pradesh,70,Verified,Regular
+C02438,53,Pune,Madhya Pradesh,4,Verified,Regular
+C02439,62,Bengaluru,Maharashtra,75,Verified,Regular
+C02440,21,Hyderabad,Tamil Nadu,75,Pending,Regular
+C02441,37,Jaipur,Delhi,69,Verified,Premium
+C02442,18,Chennai,West Bengal,76,Verified,Regular
+C02443,18,Lucknow,Maharashtra,98,Verified,Regular
+C02444,29,Lucknow,Maharashtra,9,Verified,Regular
+C02445,49,Mumbai,West Bengal,21,Verified,Regular
+C02446,65,Jaipur,Uttar Pradesh,39,Verified,New
+C02447,58,Hyderabad,Delhi,83,Verified,Regular
+C02448,52,Pune,Tamil Nadu,105,Verified,Regular
+C02449,59,Bengaluru,Rajasthan,111,Verified,Regular
+C02450,27,Hyderabad,Uttar Pradesh,70,Verified,Regular
+C02451,62,Hyderabad,Rajasthan,50,Verified,New
+C02452,65,Mumbai,Rajasthan,50,Verified,Premium
+C02453,23,Jaipur,Uttar Pradesh,8,Verified,Regular
+C02454,42,Delhi,Madhya Pradesh,56,Verified,Regular
+C02455,61,Hyderabad,West Bengal,62,Pending,Regular
+C02456,43,Delhi,Karnataka,25,Verified,Regular
+C02457,62,Delhi,Maharashtra,93,Verified,Regular
+C02458,67,Hyderabad,Rajasthan,98,Verified,New
+C02459,43,Bhopal,Delhi,37,Verified,Regular
+C02460,21,Bhopal,Rajasthan,110,Verified,Regular
+C02461,36,Hyderabad,Maharashtra,13,Verified,Regular
+C02462,29,Pune,Madhya Pradesh,110,Verified,Regular
+C02463,43,Bhopal,Karnataka,93,Verified,New
+C02464,49,Bengaluru,Madhya Pradesh,27,Verified,Premium
+C02465,42,Bhopal,Tamil Nadu,79,Pending,New
+C02466,28,Delhi,Maharashtra,38,Verified,New
+C02467,33,Bengaluru,West Bengal,96,Verified,Regular
+C02468,54,Hyderabad,Maharashtra,20,Verified,Regular
+C02469,19,Mumbai,Madhya Pradesh,30,Verified,New
+C02470,29,Lucknow,Delhi,37,Verified,Regular
+C02471,65,Lucknow,Rajasthan,24,Verified,Regular
+C02472,23,Hyderabad,Madhya Pradesh,40,Verified,New
+C02473,39,Lucknow,Karnataka,73,Verified,Premium
+C02474,28,Jaipur,Karnataka,76,Verified,Regular
+C02475,23,Lucknow,Tamil Nadu,67,Verified,Regular
+C02476,40,Lucknow,Rajasthan,23,Verified,New
+C02477,45,Pune,Madhya Pradesh,25,Verified,Regular
+C02478,27,Delhi,Rajasthan,111,Verified,Regular
+C02479,22,Bhopal,Rajasthan,31,Verified,New
+C02480,25,Kolkata,Tamil Nadu,13,Verified,New
+C02481,52,Bhopal,West Bengal,55,Verified,Regular
+C02482,63,Bhopal,Karnataka,1,Pending,New
+C02483,27,Delhi,Tamil Nadu,42,Verified,Premium
+C02484,34,Chennai,Delhi,103,Verified,Regular
+C02485,36,Delhi,Maharashtra,33,Verified,Regular
+C02486,37,Mumbai,Uttar Pradesh,85,Verified,Premium
+C02487,30,Bhopal,Uttar Pradesh,59,Verified,Regular
+C02488,20,Bhopal,Maharashtra,43,Verified,Regular
+C02489,45,Bhopal,Maharashtra,80,Verified,Regular
+C02490,36,Lucknow,Maharashtra,72,Verified,Regular
+C02491,36,Kolkata,Delhi,39,Pending,Regular
+C02492,32,Pune,Rajasthan,27,Rejected,Regular
+C02493,67,Bhopal,Karnataka,111,Verified,Regular
+C02494,50,Pune,Karnataka,21,Verified,New
+C02495,40,Kolkata,Uttar Pradesh,116,Verified,Regular
+C02496,28,Bengaluru,Uttar Pradesh,57,Verified,Regular
+C02497,60,Jaipur,Rajasthan,120,Verified,Regular
+C02498,65,Lucknow,Telangana,43,Verified,New
+C02499,19,Kolkata,Maharashtra,68,Verified,Regular
+C02500,67,Chennai,Karnataka,74,Verified,Regular

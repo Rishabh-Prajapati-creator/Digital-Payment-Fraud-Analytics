@@ -1,0 +1,2 @@
+total_transactions,total_payment_value_inr,fraud_transactions,fraud_rate_pct,fraud_value_inr,approval_rate_pct,average_transaction_value_inr
+15000,3608917.28,299,1.99,77056.31,95.84,240.59

@@ -1,0 +1,4 @@
+kyc_status,transactions,fraud_transactions,payment_value_inr,fraud_rate_pct
+Pending,928,40,213937.65,4.310344827586207
+Rejected,286,13,64069.92,4.545454545454546
+Verified,13786,246,3330909.71,1.7844189757725228

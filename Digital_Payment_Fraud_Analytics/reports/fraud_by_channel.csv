@@ -1,0 +1,4 @@
+channel,transactions,fraud_transactions,payment_value_inr,fraud_rate_pct
+Mobile App,9939,192,2408424.74,1.9317838816782373
+POS,1101,21,259103.97,1.9073569482288828
+Website,3960,86,941388.57,2.1717171717171717

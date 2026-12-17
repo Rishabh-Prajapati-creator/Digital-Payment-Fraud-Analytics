@@ -1,0 +1,251 @@
+merchant_id,merchant_name,category,merchant_risk_tier,merchant_city
+M0001,Merchant 001,Grocery,Low,Lucknow
+M0002,Merchant 002,Utilities,Low,Jaipur
+M0003,Merchant 003,Electronics,High,Jaipur
+M0004,Merchant 004,Utilities,Low,Pune
+M0005,Merchant 005,Food Delivery,Low,Hyderabad
+M0006,Merchant 006,Electronics,Medium,Bengaluru
+M0007,Merchant 007,Travel,Low,Bhopal
+M0008,Merchant 008,Grocery,Low,Pune
+M0009,Merchant 009,Utilities,Medium,Pune
+M0010,Merchant 010,Fashion,Low,Mumbai
+M0011,Merchant 011,Travel,Low,Chennai
+M0012,Merchant 012,Electronics,Medium,Kolkata
+M0013,Merchant 013,Fashion,Medium,Chennai
+M0014,Merchant 014,Travel,Low,Kolkata
+M0015,Merchant 015,Electronics,Low,Lucknow
+M0016,Merchant 016,Healthcare,Low,Mumbai
+M0017,Merchant 017,Fashion,Medium,Bhopal
+M0018,Merchant 018,Electronics,Low,Lucknow
+M0019,Merchant 019,Food Delivery,Low,Chennai
+M0020,Merchant 020,Fashion,Low,Jaipur
+M0021,Merchant 021,Travel,Medium,Mumbai
+M0022,Merchant 022,Utilities,Low,Hyderabad
+M0023,Merchant 023,Grocery,Low,Delhi
+M0024,Merchant 024,Food Delivery,Low,Kolkata
+M0025,Merchant 025,Grocery,Medium,Lucknow
+M0026,Merchant 026,Grocery,Low,Kolkata
+M0027,Merchant 027,Grocery,Medium,Jaipur
+M0028,Merchant 028,Electronics,Low,Delhi
+M0029,Merchant 029,Fashion,Low,Bhopal
+M0030,Merchant 030,Healthcare,Low,Delhi
+M0031,Merchant 031,Healthcare,Low,Pune
+M0032,Merchant 032,Grocery,Low,Kolkata
+M0033,Merchant 033,Healthcare,Medium,Lucknow
+M0034,Merchant 034,Utilities,Low,Bhopal
+M0035,Merchant 035,Food Delivery,Medium,Pune
+M0036,Merchant 036,Entertainment,Low,Pune
+M0037,Merchant 037,Travel,Low,Chennai
+M0038,Merchant 038,Fashion,Low,Pune
+M0039,Merchant 039,Food Delivery,Low,Kolkata
+M0040,Merchant 040,Utilities,Low,Kolkata
+M0041,Merchant 041,Utilities,High,Pune
+M0042,Merchant 042,Electronics,Medium,Chennai
+M0043,Merchant 043,Healthcare,Medium,Delhi
+M0044,Merchant 044,Fashion,Medium,Mumbai
+M0045,Merchant 045,Entertainment,Low,Chennai
+M0046,Merchant 046,Fashion,Low,Hyderabad
+M0047,Merchant 047,Grocery,Low,Kolkata
+M0048,Merchant 048,Healthcare,Medium,Bhopal
+M0049,Merchant 049,Food Delivery,Low,Jaipur
+M0050,Merchant 050,Electronics,Low,Lucknow
+M0051,Merchant 051,Grocery,Medium,Pune
+M0052,Merchant 052,Electronics,Low,Bhopal
+M0053,Merchant 053,Electronics,Medium,Bhopal
+M0054,Merchant 054,Healthcare,Low,Delhi
+M0055,Merchant 055,Electronics,Medium,Kolkata
+M0056,Merchant 056,Electronics,Medium,Pune
+M0057,Merchant 057,Entertainment,Low,Bhopal
+M0058,Merchant 058,Healthcare,Low,Pune
+M0059,Merchant 059,Electronics,Low,Mumbai
+M0060,Merchant 060,Utilities,Low,Bengaluru
+M0061,Merchant 061,Food Delivery,Low,Delhi
+M0062,Merchant 062,Food Delivery,Low,Bengaluru
+M0063,Merchant 063,Fashion,Low,Mumbai
+M0064,Merchant 064,Entertainment,Low,Jaipur
+M0065,Merchant 065,Healthcare,Low,Chennai
+M0066,Merchant 066,Utilities,High,Kolkata
+M0067,Merchant 067,Healthcare,Low,Bhopal
+M0068,Merchant 068,Grocery,Low,Kolkata
+M0069,Merchant 069,Utilities,Low,Chennai
+M0070,Merchant 070,Healthcare,Low,Bengaluru
+M0071,Merchant 071,Food Delivery,Medium,Jaipur
+M0072,Merchant 072,Healthcare,Low,Pune
+M0073,Merchant 073,Fashion,Medium,Jaipur
+M0074,Merchant 074,Healthcare,Low,Mumbai
+M0075,Merchant 075,Healthcare,Medium,Delhi
+M0076,Merchant 076,Food Delivery,Medium,Delhi
+M0077,Merchant 077,Utilities,Medium,Kolkata
+M0078,Merchant 078,Food Delivery,Low,Pune
+M0079,Merchant 079,Fashion,Low,Hyderabad
+M0080,Merchant 080,Food Delivery,Medium,Hyderabad
+M0081,Merchant 081,Healthcare,Low,Kolkata
+M0082,Merchant 082,Grocery,Low,Bhopal
+M0083,Merchant 083,Electronics,Low,Bhopal
+M0084,Merchant 084,Travel,Low,Chennai
+M0085,Merchant 085,Fashion,Low,Kolkata
+M0086,Merchant 086,Food Delivery,Low,Mumbai
+M0087,Merchant 087,Fashion,Low,Bhopal
+M0088,Merchant 088,Utilities,Low,Mumbai
+M0089,Merchant 089,Grocery,Low,Hyderabad
+M0090,Merchant 090,Fashion,Medium,Jaipur
+M0091,Merchant 091,Utilities,Low,Bhopal
+M0092,Merchant 092,Travel,Medium,Delhi
+M0093,Merchant 093,Utilities,Low,Kolkata
+M0094,Merchant 094,Utilities,Low,Delhi
+M0095,Merchant 095,Fashion,Medium,Mumbai
+M0096,Merchant 096,Travel,Medium,Chennai
+M0097,Merchant 097,Healthcare,Medium,Pune
+M0098,Merchant 098,Healthcare,Medium,Bengaluru
+M0099,Merchant 099,Grocery,Medium,Bhopal
+M0100,Merchant 100,Utilities,Medium,Kolkata
+M0101,Merchant 101,Travel,Medium,Chennai
+M0102,Merchant 102,Grocery,Medium,Chennai
+M0103,Merchant 103,Utilities,Low,Chennai
+M0104,Merchant 104,Grocery,Low,Delhi
+M0105,Merchant 105,Fashion,Low,Kolkata
+M0106,Merchant 106,Utilities,Low,Jaipur
+M0107,Merchant 107,Entertainment,Medium,Chennai
+M0108,Merchant 108,Travel,Low,Chennai
+M0109,Merchant 109,Entertainment,Low,Bhopal
+M0110,Merchant 110,Entertainment,Medium,Kolkata
+M0111,Merchant 111,Travel,Low,Bengaluru
+M0112,Merchant 112,Electronics,Medium,Mumbai
+M0113,Merchant 113,Utilities,Low,Lucknow
+M0114,Merchant 114,Grocery,Low,Kolkata
+M0115,Merchant 115,Healthcare,Low,Kolkata
+M0116,Merchant 116,Travel,Low,Bengaluru
+M0117,Merchant 117,Entertainment,Low,Delhi
+M0118,Merchant 118,Utilities,Low,Chennai
+M0119,Merchant 119,Travel,Low,Jaipur
+M0120,Merchant 120,Healthcare,Low,Bengaluru
+M0121,Merchant 121,Entertainment,Medium,Pune
+M0122,Merchant 122,Healthcare,Low,Bhopal
+M0123,Merchant 123,Grocery,Low,Bengaluru
+M0124,Merchant 124,Travel,Low,Bengaluru
+M0125,Merchant 125,Healthcare,High,Bengaluru
+M0126,Merchant 126,Entertainment,Medium,Bhopal
+M0127,Merchant 127,Travel,High,Pune
+M0128,Merchant 128,Grocery,Medium,Bhopal
+M0129,Merchant 129,Fashion,Low,Bhopal
+M0130,Merchant 130,Food Delivery,Medium,Chennai
+M0131,Merchant 131,Utilities,Low,Mumbai
+M0132,Merchant 132,Healthcare,Medium,Hyderabad
+M0133,Merchant 133,Grocery,Low,Pune
+M0134,Merchant 134,Travel,Low,Hyderabad
+M0135,Merchant 135,Fashion,Medium,Mumbai
+M0136,Merchant 136,Healthcare,Medium,Bhopal
+M0137,Merchant 137,Electronics,High,Hyderabad
+M0138,Merchant 138,Electronics,Low,Kolkata
+M0139,Merchant 139,Fashion,Low,Bhopal
+M0140,Merchant 140,Grocery,Low,Pune
+M0141,Merchant 141,Utilities,Low,Kolkata
+M0142,Merchant 142,Food Delivery,Low,Mumbai
+M0143,Merchant 143,Food Delivery,Low,Kolkata
+M0144,Merchant 144,Healthcare,Medium,Lucknow
+M0145,Merchant 145,Travel,Low,Bhopal
+M0146,Merchant 146,Fashion,Medium,Mumbai
+M0147,Merchant 147,Travel,Medium,Bengaluru
+M0148,Merchant 148,Entertainment,Low,Mumbai
+M0149,Merchant 149,Food Delivery,Low,Bhopal
+M0150,Merchant 150,Electronics,Low,Bengaluru
+M0151,Merchant 151,Utilities,Low,Pune
+M0152,Merchant 152,Utilities,Medium,Chennai
+M0153,Merchant 153,Electronics,Low,Kolkata
+M0154,Merchant 154,Food Delivery,Low,Lucknow
+M0155,Merchant 155,Food Delivery,High,Hyderabad
+M0156,Merchant 156,Electronics,Medium,Jaipur
+M0157,Merchant 157,Grocery,Medium,Bengaluru
+M0158,Merchant 158,Utilities,Low,Delhi
+M0159,Merchant 159,Food Delivery,High,Delhi
+M0160,Merchant 160,Utilities,Low,Hyderabad
+M0161,Merchant 161,Travel,Low,Pune
+M0162,Merchant 162,Food Delivery,Medium,Jaipur
+M0163,Merchant 163,Healthcare,Medium,Lucknow
+M0164,Merchant 164,Electronics,Low,Pune
+M0165,Merchant 165,Utilities,Low,Chennai
+M0166,Merchant 166,Electronics,Low,Delhi
+M0167,Merchant 167,Grocery,Medium,Bhopal
+M0168,Merchant 168,Healthcare,Medium,Hyderabad
+M0169,Merchant 169,Electronics,Low,Jaipur
+M0170,Merchant 170,Utilities,Low,Kolkata
+M0171,Merchant 171,Food Delivery,Medium,Bhopal
+M0172,Merchant 172,Entertainment,Medium,Bhopal
+M0173,Merchant 173,Food Delivery,Low,Jaipur
+M0174,Merchant 174,Utilities,Low,Kolkata
+M0175,Merchant 175,Healthcare,High,Delhi
+M0176,Merchant 176,Entertainment,Low,Mumbai
+M0177,Merchant 177,Utilities,Low,Pune
+M0178,Merchant 178,Electronics,Low,Jaipur
+M0179,Merchant 179,Electronics,Low,Jaipur
+M0180,Merchant 180,Travel,Medium,Bengaluru
+M0181,Merchant 181,Utilities,Low,Pune
+M0182,Merchant 182,Utilities,Low,Lucknow
+M0183,Merchant 183,Entertainment,Low,Mumbai
+M0184,Merchant 184,Grocery,Medium,Hyderabad
+M0185,Merchant 185,Electronics,Low,Bhopal
+M0186,Merchant 186,Electronics,Low,Delhi
+M0187,Merchant 187,Food Delivery,Low,Hyderabad
+M0188,Merchant 188,Utilities,Low,Chennai
+M0189,Merchant 189,Grocery,High,Kolkata
+M0190,Merchant 190,Entertainment,Medium,Bengaluru
+M0191,Merchant 191,Fashion,Medium,Jaipur
+M0192,Merchant 192,Utilities,Low,Bengaluru
+M0193,Merchant 193,Entertainment,Low,Hyderabad
+M0194,Merchant 194,Grocery,High,Pune
+M0195,Merchant 195,Entertainment,Low,Mumbai
+M0196,Merchant 196,Healthcare,Medium,Jaipur
+M0197,Merchant 197,Healthcare,Low,Kolkata
+M0198,Merchant 198,Electronics,Low,Lucknow
+M0199,Merchant 199,Travel,Low,Bengaluru
+M0200,Merchant 200,Electronics,Low,Hyderabad
+M0201,Merchant 201,Travel,Low,Lucknow
+M0202,Merchant 202,Healthcare,Low,Mumbai
+M0203,Merchant 203,Entertainment,Low,Chennai
+M0204,Merchant 204,Entertainment,Low,Chennai
+M0205,Merchant 205,Travel,Medium,Chennai
+M0206,Merchant 206,Healthcare,Low,Chennai
+M0207,Merchant 207,Healthcare,Medium,Jaipur
+M0208,Merchant 208,Entertainment,Low,Delhi
+M0209,Merchant 209,Entertainment,Low,Lucknow
+M0210,Merchant 210,Utilities,Low,Lucknow
+M0211,Merchant 211,Grocery,High,Delhi
+M0212,Merchant 212,Fashion,Low,Bhopal
+M0213,Merchant 213,Entertainment,Medium,Bengaluru
+M0214,Merchant 214,Fashion,Low,Mumbai
+M0215,Merchant 215,Electronics,Medium,Hyderabad
+M0216,Merchant 216,Healthcare,Medium,Jaipur
+M0217,Merchant 217,Travel,High,Lucknow
+M0218,Merchant 218,Entertainment,Low,Kolkata
+M0219,Merchant 219,Fashion,High,Lucknow
+M0220,Merchant 220,Fashion,Low,Bengaluru
+M0221,Merchant 221,Fashion,Medium,Lucknow
+M0222,Merchant 222,Fashion,Low,Kolkata
+M0223,Merchant 223,Travel,Low,Delhi
+M0224,Merchant 224,Fashion,Low,Delhi
+M0225,Merchant 225,Entertainment,Medium,Bengaluru
+M0226,Merchant 226,Fashion,Low,Mumbai
+M0227,Merchant 227,Travel,Low,Bengaluru
+M0228,Merchant 228,Entertainment,Low,Bhopal
+M0229,Merchant 229,Travel,Medium,Bengaluru
+M0230,Merchant 230,Grocery,Low,Kolkata
+M0231,Merchant 231,Grocery,Medium,Bhopal
+M0232,Merchant 232,Travel,Low,Bengaluru
+M0233,Merchant 233,Utilities,Medium,Kolkata
+M0234,Merchant 234,Healthcare,Medium,Chennai
+M0235,Merchant 235,Electronics,Medium,Bengaluru
+M0236,Merchant 236,Food Delivery,Medium,Bhopal
+M0237,Merchant 237,Fashion,Low,Kolkata
+M0238,Merchant 238,Travel,Low,Chennai
+M0239,Merchant 239,Travel,Medium,Lucknow
+M0240,Merchant 240,Fashion,Low,Bhopal
+M0241,Merchant 241,Grocery,Low,Jaipur
+M0242,Merchant 242,Grocery,Medium,Lucknow
+M0243,Merchant 243,Food Delivery,Low,Hyderabad
+M0244,Merchant 244,Electronics,Low,Hyderabad
+M0245,Merchant 245,Fashion,High,Bengaluru
+M0246,Merchant 246,Grocery,Low,Kolkata
+M0247,Merchant 247,Grocery,Low,Lucknow
+M0248,Merchant 248,Electronics,Low,Kolkata
+M0249,Merchant 249,Travel,Low,Pune
+M0250,Merchant 250,Electronics,Medium,Jaipur
